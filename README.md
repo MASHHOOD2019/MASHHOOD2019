@@ -1,5 +1,5 @@
 ![Banner](assets/images/meme-banner.jpg)
-![MASHHOOD — QA, AI Evaluation, Build](assets/wordmark.svg)
+![MASHHOOD — QA, AI Evaluation, Build](assets/wordmark.svg?v=2)
 ![Typing animation](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Software+Engineer;Industrial+Systems+Builder;QA+%26+Automation+in+Practice;Building+in+Public)
 
 <div style="background:#111318;border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:24px;">
@@ -39,10 +39,7 @@
 
 ## 📊 Stats & activity
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=MASHHOOD2019&show_icons=true&theme=tokyonight&hide_border=true)
 ![Streak stats](https://streak-stats.demolab.com/?user=MASHHOOD2019&theme=tokyonight&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MASHHOOD2019&layout=compact&theme=tokyonight&hide_border=true)
-![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=MASHHOOD2019&theme=tokyo-night&hide_border=true&area=true)
 
 ## 🐍 Contribution snake
 
