@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="64" viewBox="0 0 200 64">
+  <style>
+    @keyframes iconPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.55; } }
+    .icon-pulse { animation: iconPulse 2.4s ease-in-out infinite; }
+  </style>
+  <rect x="1" y="1" width="198" height="62" rx="31" fill="#111318" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
+  <g class="icon-pulse">
+    <rect x="24" y="18" width="28" height="28" rx="6" fill="#0A66C2"/>
+    <text x="38" y="39" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="900" fill="#FFFFFF" text-anchor="middle">in</text>
+  </g>
+  <text x="66" y="41" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">LinkedIn</text>
+</svg>

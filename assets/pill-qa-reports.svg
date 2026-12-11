@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="64" viewBox="0 0 224 64">
+  <style>
+    @keyframes iconPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.55; } }
+    .icon-pulse { animation: iconPulse 2.4s ease-in-out infinite; }
+  </style>
+  <rect x="1" y="1" width="222" height="62" rx="31" fill="#101A2C" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
+  <g class="icon-pulse">
+    <path d="M 28 18 L 44 18 L 44 46 L 28 46 Z M 32 26 L 40 26 M 32 32 L 40 32 M 32 38 L 37 38" fill="none" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="58" y="41" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">QA reports</text>
+</svg>

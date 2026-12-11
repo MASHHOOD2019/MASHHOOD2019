@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <style>
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes shimmer { 0%, 100% { opacity: 1; } 50% { opacity: 0.7; } }
+    .wm-title { animation: fadeUp 0.8s ease-out both; }
+    .wm-tag { animation: fadeUp 0.8s ease-out 0.2s both, shimmer 2.6s ease-in-out 1s infinite; }
+  </style>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#1E40AF"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1200" height="300" rx="24" fill="#0F131C"/>
+  <text class="wm-title" x="20" y="150" font-family="Arial, Helvetica, sans-serif" font-size="120" font-weight="900" letter-spacing="6" fill="#FFFFFF">MASHHOOD</text>
+  <text class="wm-tag" x="22" y="215" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" letter-spacing="8" fill="#2563EB">QA • AI EVALUATION • BUILD</text>
+  <rect x="22" y="245" width="340" height="8" rx="4" fill="url(#accent)">
+    <animate attributeName="width" from="0" to="340" dur="1s" begin="0.3s" fill="freeze"/>
+  </rect>
+</svg>

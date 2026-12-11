@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+  <defs>
+    <linearGradient id="lime" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C8FF3D"/>
+      <stop offset="1" stop-color="#7CE800"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="580" height="170" rx="16" fill="#111318" stroke="rgba(255,255,255,0.08)"/>
+  <text x="40" y="95" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="900" fill="#C8FF3D">7</text>
+  <text x="40" y="140" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#C9D1D9">Founders fixed my findings</text>
+  <rect x="610" y="10" width="580" height="170" rx="16" fill="#111318" stroke="rgba(255,255,255,0.08)"/>
+  <text x="640" y="95" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="900" fill="#C8FF3D">20</text>
+  <text x="640" y="140" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#C9D1D9">Public repos</text>
+  <rect x="10" y="200" width="580" height="170" rx="16" fill="#111318" stroke="rgba(255,255,255,0.08)"/>
+  <text x="40" y="285" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="900" fill="#C8FF3D">12+</text>
+  <text x="40" y="330" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#C9D1D9">Issues filed on popular repos</text>
+  <rect x="610" y="200" width="580" height="170" rx="16" fill="#111318" stroke="rgba(255,255,255,0.08)"/>
+  <text x="640" y="285" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="900" fill="#C8FF3D">5</text>
+  <text x="640" y="330" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#C9D1D9">Years of hands-on experience</text>
+</svg>

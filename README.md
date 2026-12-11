@@ -1,34 +1,33 @@
 ![Banner](assets/images/meme-banner.jpg)
-![Typing animation](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Software+Engineer;Industrial+Systems+Builder;QA+%26+Automation+in+Practice;Building+in+Public)
+![MASHHOOD — QA, AI Evaluation, Build](assets/wordmark.svg?v=3)
+![Typing animation](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=650&lines=Software+Engineer;Industrial+Systems+Builder;QA+%26+Automation+in+Practice;Building+in+Public)
+![QA, AI Evaluation, Build](assets/tagline-pills.svg)
 
-## 👋 About
+![Dashboard](assets/dashboard-hero.svg)
 
-Software Engineering undergraduate at MAJU, Karachi, building reliable software for industrial and infrastructure systems. Hands-on in C/C++, web development, and QA — now growing into Python, TypeScript, React, and FastAPI, one public project at a time.
+![About](assets/about-card.svg?v=2)
 
-📍 Karachi, Pakistan — open to remote & on-site roles
+![Stack](assets/stack-pills.svg)
 
-## 🛠️ Core stack
-
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white), ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white), ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white), ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black), ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white), ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white), ![GSAP](https://img.shields.io/badge/GSAP-0AE448?style=for-the-badge&logo=greensock&logoColor=black), ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white), ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white), ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-## 🌱 Growing into
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white), ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black), ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white), ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white), ![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
+<a href="https://linkedin.com/in/mashhood-ali-514862296"><img src="assets/pill-linkedin.svg" height="48" alt="LinkedIn"></a> <a href="mailto:mashhoodalisahito95@gmail.com"><img src="assets/pill-email.svg" height="48" alt="Email"></a> <a href="https://github.com/MASHHOOD2019/qa-reports"><img src="assets/pill-qa-reports.svg" height="48" alt="QA reports"></a>
 
 ## 🚀 Featured systems
 
-| System | Stack | What it does |
-|---|---|---|
-| [Telemetry Logger & Dashboard](https://github.com/MASHHOOD2019/Applied-Systems-DEV/tree/main/telemetry-logger) | Python, FastAPI, SQLite, JS | Industrial data-logging API with a live dashboard and sensor simulator |
-| [Secure Local Vault](https://github.com/MASHHOOD2019/Applied-Systems-DEV/tree/main/secure-vault) | Python, cryptography | Offline encrypted credential store — PBKDF2 + Fernet, master password never stored |
-| [QA Bug Tracker Dashboard](https://github.com/MASHHOOD2019/Applied-Systems-DEV/tree/main/qa-bug-tracker) | HTML, CSS, JavaScript | Full bug lifecycle tool with triage filters, fix-rate stats, and JSON/CSV report export |
+### [Telemetry Logger & Dashboard](https://github.com/MASHHOOD2019/Applied-Systems-DEV/tree/main/telemetry-logger)
+**Stack:** Python, FastAPI, SQLite, JS
+Industrial data-logging API with a live dashboard and sensor simulator
+
+### [Secure Local Vault](https://github.com/MASHHOOD2019/Applied-Systems-DEV/tree/main/secure-vault)
+**Stack:** Python, cryptography
+Offline encrypted credential store — PBKDF2 + Fernet, master password never stored
+
+### [QA Bug Tracker Dashboard](https://github.com/MASHHOOD2019/Applied-Systems-DEV/tree/main/qa-bug-tracker)
+**Stack:** HTML, CSS, JavaScript
+Full bug lifecycle tool with triage filters, fix-rate stats, and JSON/CSV report export
 
 ## 📊 Stats & activity
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=MASHHOOD2019&show_icons=true&theme=tokyonight&hide_border=true)
 ![Streak stats](https://streak-stats.demolab.com/?user=MASHHOOD2019&theme=tokyonight&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MASHHOOD2019&layout=compact&theme=tokyonight&hide_border=true)
-![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=MASHHOOD2019&theme=tokyo-night&hide_border=true&area=true)
 
 ## 🐍 Contribution snake
 
@@ -41,10 +40,10 @@ Software Engineering undergraduate at MAJU, Karachi, building reliable software 
 - **Software Intern** — CodeAlpha
 - **HR Administrator / Technical Operations** — Freelance (Odoo, Outlook, MS Office)
 
-## 🎓 Final-year project direction
+## 🧭 What I build
 
 Secure local databases • industrial automation tools • telemetry / data-logging software • enterprise dashboards
 
 ## 📫 Connect
 
-[LinkedIn](https://linkedin.com/in/mashhood-ali-514862296) • mashhoodalisahito95@gmail.com • Fiverr: website QA, landing pages, C++ programs
+[LinkedIn](https://linkedin.com/in/mashhood-ali-514862296) • mashhoodalisahito95@gmail.com • [QA reports](https://github.com/MASHHOOD2019/qa-reports)

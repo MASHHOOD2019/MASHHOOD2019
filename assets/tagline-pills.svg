@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90">
+  <style>
+    @keyframes pillIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    .pill-in { animation: pillIn 0.6s ease-out both; }
+  </style>
+  <g class="pill-in" style="animation-delay:.1s">
+    <rect x="302" y="13" width="94" height="64" rx="32" fill="#101A2C" stroke="#2563EB" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="349" y="55" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="4" fill="#2563EB" text-anchor="middle">QA</text>
+  </g>
+  <g class="pill-in" style="animation-delay:.25s">
+    <rect x="420" y="13" width="303" height="64" rx="32" fill="#101A2C" stroke="#2563EB" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="571" y="55" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="4" fill="#2563EB" text-anchor="middle">AI EVALUATION</text>
+  </g>
+  <g class="pill-in" style="animation-delay:.4s">
+    <rect x="747" y="13" width="151" height="64" rx="32" fill="#101A2C" stroke="#2563EB" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="822" y="55" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="4" fill="#2563EB" text-anchor="middle">BUILD</text>
+  </g>
+</svg>
