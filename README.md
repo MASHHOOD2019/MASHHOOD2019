@@ -1,11 +1,22 @@
 ![Banner](assets/images/meme-banner.jpg)
+![MASHHOOD — QA, AI Evaluation, Build](assets/wordmark.svg)
 ![Typing animation](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Software+Engineer;Industrial+Systems+Builder;QA+%26+Automation+in+Practice;Building+in+Public)
 
-## 👋 About
+<div style="background:#111318;border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:24px;">
+<h2 style="color:#ffffff;margin:0 0 8px 0;">Breaking things that matter.</h2>
+<p style="color:#c9d1d9;margin:0 0 8px 0;">Independent AI evaluation &amp; QA specialist. I break software for a living — 7 founders fixed my findings on their public repos — and I build the tools to prove it: telemetry, secure vaults, uptime monitors, bug trackers.</p>
+<p style="color:#8b949e;margin:0;">🌍 Open to remote work • mashhoodalisahito95@gmail.com</p>
+</div>
 
-Software Engineering undergraduate at MAJU, Karachi, building reliable software for industrial and infrastructure systems. Hands-on in C/C++, web development, and QA — now growing into Python, TypeScript, React, and FastAPI, one public project at a time.
+## 📊 By the numbers
 
-📍 Karachi, Pakistan — open to remote & on-site roles
+<table>
+<tr>
+<td><div style="background:#111318;border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:20px;text-align:center;"><h3 style="color:#C8FF3D;font-size:36px;margin:0;">7</h3><p style="color:#c9d1d9;margin:8px 0 0 0;">Founders fixed my findings</p></div></td>
+<td><div style="background:#111318;border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:20px;text-align:center;"><h3 style="color:#C8FF3D;font-size:36px;margin:0;">20</h3><p style="color:#c9d1d9;margin:8px 0 0 0;">Public repos</p></div></td>
+<td><div style="background:#111318;border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:20px;text-align:center;"><h3 style="color:#C8FF3D;font-size:36px;margin:0;">12+</h3><p style="color:#c9d1d9;margin:8px 0 0 0;">Issues filed on popular repos</p></div></td>
+</tr>
+</table>
 
 ## 🛠️ Core stack
 
@@ -41,10 +52,10 @@ Software Engineering undergraduate at MAJU, Karachi, building reliable software 
 - **Software Intern** — CodeAlpha
 - **HR Administrator / Technical Operations** — Freelance (Odoo, Outlook, MS Office)
 
-## 🎓 Final-year project direction
+## 🧭 What I build
 
 Secure local databases • industrial automation tools • telemetry / data-logging software • enterprise dashboards
 
 ## 📫 Connect
 
-[LinkedIn](https://linkedin.com/in/mashhood-ali-514862296) • mashhoodalisahito95@gmail.com • Fiverr: website QA, landing pages, C++ programs
+[LinkedIn](https://linkedin.com/in/mashhood-ali-514862296) • mashhoodalisahito95@gmail.com • [QA reports](https://github.com/MASHHOOD2019/qa-reports)
