@@ -14,7 +14,10 @@
 <tr>
 <td><div style="background:#111318;border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:20px;text-align:center;"><h3 style="color:#C8FF3D;font-size:36px;margin:0;">7</h3><p style="color:#c9d1d9;margin:8px 0 0 0;">Founders fixed my findings</p></div></td>
 <td><div style="background:#111318;border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:20px;text-align:center;"><h3 style="color:#C8FF3D;font-size:36px;margin:0;">20</h3><p style="color:#c9d1d9;margin:8px 0 0 0;">Public repos</p></div></td>
+</tr>
+<tr>
 <td><div style="background:#111318;border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:20px;text-align:center;"><h3 style="color:#C8FF3D;font-size:36px;margin:0;">12+</h3><p style="color:#c9d1d9;margin:8px 0 0 0;">Issues filed on popular repos</p></div></td>
+<td><div style="background:#111318;border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:20px;text-align:center;"><h3 style="color:#C8FF3D;font-size:36px;margin:0;">5</h3><p style="color:#c9d1d9;margin:8px 0 0 0;">Years of hands-on experience</p></div></td>
 </tr>
 </table>
 
