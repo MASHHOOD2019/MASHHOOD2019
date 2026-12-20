@@ -1,5 +1,11 @@
 <p align="center"><strong>Don't read my profile. Play it. Sound on, or you missed the point.</strong></p>
 
+
+
+https://github.com/user-attachments/assets/533abe67-785b-4505-848e-352e87284764
+
+
+
 <!-- Theme: black is active. To switch to pink-yellow, swap profile-black.svg with profile-pink-yellow.svg in the line below. -->
 <p align="center"><a href="https://mashhood2019.github.io/MASHHOOD2019/"><img src="assets/profile-black.svg" alt="Mashhood Ali — QA, AI Evaluation, Build. Click to open the interactive profile" width="100%"></a></p>
 
