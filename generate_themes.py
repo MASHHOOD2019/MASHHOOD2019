@@ -4,7 +4,7 @@ Stdlib only. In GitHub Actions: GITHUB_TOKEN + GraphQL, real numbers + real
 contribution days. Local: verified fallback (20 Dec 2026). --ci never
 overwrites on API failure. Output: assets/profile-black.svg,
 assets/profile-pink-yellow.svg (SVG-safe animation only)."""
-import json,os,sys,urllib.request,datetime,html,random
+import json,os,sys,urllib.request,datetime,html,random,re
 USER="MASHHOOD2019"; FOUNDERS=7
 STACK=[("C","#A8B9CC"),("C++","#00599C"),("Python","#3776AB"),("JavaScript","#F7DF1E"),
 ("HTML5","#E34F26"),("CSS3","#1572B6"),("GSAP","#88CE02"),("SQLite","#0F80CC"),
@@ -99,6 +99,31 @@ def render(s,t):
 <text x="40" y="1064" fill="{t["ink"]}" font-size="26" font-weight="750">Currently building</text>{rec}
 <text x="40" y="1212" fill="{t["muted"]}" font-size="14">Breaking things that matter. · Auto-updated {now} · Source: {e(s["source"])}</text>
 </g></svg>'''
+
+def strip_video_poster(svg):
+    """Real video player lives in README; never duplicate its poster in SVG."""
+    if "INTRO VIDEO" not in svg: return svg
+    start=svg.index('<rect x="36" y="36" width="1128" height="430"')
+    name=svg.index('<rect x="36" y="540" width="1128" height="240"')
+    head,rest=svg[:start],svg[name:].rstrip()
+    head=(head.replace('viewBox="0 0 1200 3388"','viewBox="0 0 1200 2884"')
+      .replace('width="1200" height="3388"','width="1200" height="2884"')
+      .replace('<rect width="1200" height="3388" rx="30"/>','<rect width="1200" height="2884" rx="30"/>')
+      .replace('<rect width="1200" height="3388" fill="url(#bg)"/>','<rect width="1200" height="2884" fill="url(#bg)"/>')
+      .replace('cy="1694"','cy="1190"').replace('cy="3188"','cy="2684"'))
+    assert rest.endswith('</g></svg>')
+    return head+'<g transform="translate(0,-504)">'+rest[:-len('</g></svg>')]+'</g></g></svg>\n'
+def update_detailed(svg,s):
+    svg=strip_video_poster(svg)
+    for label,val in [("PUBLIC REPOS",s["repos"]),("ISSUES FILED",s["issues"]),
+                      ("CONTRIBUTIONS",s["contributions"]),("FOLLOWERS",s["followers"])]:
+        svg=re.sub(r'>\d+</text>(<text[^>]*>'+label+r'</text>)',f'>{val}</text>\\1',svg,count=1)
+    svg=re.sub(r'>\d+ in the last year</text>',f'>{s["contributions"]} in the last year</text>',svg)
+    svg=re.sub(r'Current streak \d+ days',f'Current streak {s["streak"]} days',svg)
+    svg=re.sub(r'Longest streak \d+ days',f'Longest streak {s["longest"]} days',svg)
+    pct=min(100,round(s["streak"]/30*100))
+    svg=re.sub(r'Goal: 30-day streak — \d+/30 \(\d+%\)',f'Goal: 30-day streak — {s["streak"]}/30 ({pct}%)',svg)
+    return svg
 if __name__=="__main__":
     outdir=sys.argv[1] if len(sys.argv)>1 else "assets"
     try: stats=fetch()
@@ -107,5 +132,10 @@ if __name__=="__main__":
         stats=fallback(); print("fallback:",ex)
     os.makedirs(outdir,exist_ok=True)
     for name,t in THEMES.items():
-        p=os.path.join(outdir,f"profile-{name}.svg"); open(p,"w").write(render(stats,t)); print("wrote",p)
+        p=os.path.join(outdir,f"profile-{name}.svg")
+        existing=open(p).read() if os.path.exists(p) else ""
+        # Preserve locked detailed design (chart/streak/logos/animation);
+        # only refresh numbers and guarantee no video poster returns.
+        out=update_detailed(existing,stats) if "MASHHOOD ALI" in existing and "The stack" in existing else render(stats,t)
+        open(p,"w").write(out); print("wrote",p)
     print({k:v for k,v in stats.items() if k!="days"})
