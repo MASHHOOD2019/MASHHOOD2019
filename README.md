@@ -1,13 +1,7 @@
-![Banner](assets/images/meme-banner.jpg)
-![MASHHOOD — QA, AI Evaluation, Build](assets/wordmark.svg?v=3)
-![Typing animation](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=650&lines=Software+Engineer;Industrial+Systems+Builder;QA+%26+Automation+in+Practice;Building+in+Public)
-![QA, AI Evaluation, Build](assets/tagline-pills.svg)
+<p align="center"><strong>Don't read my profile. Play it. Sound on, or you missed the point.</strong></p>
 
-![Dashboard](assets/dashboard-hero.svg)
-
-![About](assets/about-card.svg?v=2)
-
-![Stack](assets/stack-pills.svg)
+<!-- Theme: black is active. To switch to pink-yellow, swap profile-black.svg with profile-pink-yellow.svg in the line below. -->
+<p align="center"><img src="assets/profile-black.svg" alt="Mashhood Ali — QA, AI Evaluation, Build" width="100%"></p>
 
 <a href="https://linkedin.com/in/mashhood-ali-514862296"><img src="assets/pill-linkedin.svg" height="48" alt="LinkedIn"></a> <a href="mailto:mashhoodalisahito95@gmail.com"><img src="assets/pill-email.svg" height="48" alt="Email"></a> <a href="https://github.com/MASHHOOD2019/qa-reports"><img src="assets/pill-qa-reports.svg" height="48" alt="QA reports"></a>
 
@@ -107,3 +101,5 @@ Secure local databases • industrial automation tools • telemetry / data-logg
 ## 📫 Connect
 
 [LinkedIn](https://linkedin.com/in/mashhood-ali-514862296) • mashhoodalisahito95@gmail.com • [QA reports](https://github.com/MASHHOOD2019/qa-reports)
+
+![Banner](assets/images/meme-banner.jpg)
