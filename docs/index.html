@@ -167,6 +167,16 @@ footer p{color:var(--muted);margin-top:12px;font-size:14px}
  html{scroll-behavior:auto}.reveal{opacity:1;transform:none}.chip{opacity:1;transform:none}
  .progress i{animation:none;width:38%}.play::before,.play::after{display:none}
 }
+
+/* Anime.js motion layer (original) */
+body{transition:background .7s ease,color .5s ease}
+#scrollProgress{position:fixed;top:0;left:0;height:4px;width:0;z-index:80;background:linear-gradient(90deg,#fff,#ff3b30,#f28bb4,#f5b301);box-shadow:0 0 18px rgba(255,80,120,.75)}
+.letter{display:inline-block;will-change:transform,opacity;transform-origin:50% 100%}
+.thumbs,.stats{perspective:1100px}
+.thumb,.stat,.glass{transform-style:preserve-3d;will-change:transform}
+.thumb .logo{will-change:transform}
+.reveal.anime-in{transition:none}
+@media(prefers-reduced-motion:reduce){#scrollProgress{display:none}}
 </style>
 <style>
 .clickbait{text-align:center;padding:18px 16px 8px;font-size:clamp(17px,2.6vw,24px);font-weight:420;letter-spacing:-.015em;color:var(--ink)}
@@ -307,7 +317,7 @@ video.intro{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-
 @media(max-width:820px){.chartsec{padding:24px 18px}.chart{padding:18px}.thumbs{grid-template-columns:repeat(3,1fr);gap:10px}.logo{width:52px;height:52px;font-size:18px}.thumb{padding:16px 8px 13px}.thumb h3{font-size:13.5px}}
 @media(prefers-reduced-motion:reduce){.thumb{opacity:1;transform:none}.goalbar i{animation:none;width:23.3%}.flame{animation:none}}
 </style>
-</head><body data-theme="black">
+</head><body data-theme="black"><div id="scrollProgress" aria-hidden="true"></div>
 <button id="themeToggle" aria-label="Switch theme">◐ YELLOW-PINK</button>
 <div class="orbs" aria-hidden="true"><i></i><i></i><i></i></div><div class="grain" aria-hidden="true"></div>
 <main>
@@ -465,6 +475,7 @@ video.intro{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-
 </section>
 
 </main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
 <script>
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* stack chips */
@@ -532,4 +543,68 @@ document.querySelector('.play').addEventListener('click',async()=>{poster.classL
  vid.src=URL.createObjectURL(new Blob([bytes],{type:'video/mp4'}));vidReady=true;}
  vid.muted=false;vid.play();});
 vid.addEventListener('ended',()=>poster.classList.remove('playing'));
-</script></body></html>
+</script>
+<script>
+/* Smooth motion layer powered by Anime.js — original choreography for Mashhood's profile */
+(function(){
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(reduced||typeof anime==='undefined'){document.querySelectorAll('.reveal').forEach(e=>e.classList.add('in'));return;}
+ const spring='spring(1, 82, 11, 0)';
+ /* scroll progress */
+ const bar=document.getElementById('scrollProgress');
+ addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+ /* drifting orbs, physics-feel */
+ anime({targets:'.orbs i',translateX:()=>anime.random(-70,70),translateY:()=>anime.random(-50,60),scale:()=>anime.random(92,118)/100,duration:5200,easing:'easeInOutSine',direction:'alternate',loop:true,delay:anime.stagger(700)});
+ /* letter-by-letter headings */
+ document.querySelectorAll('h1').forEach(h=>{
+   const walk=node=>{[...node.childNodes].forEach(n=>{
+     if(n.nodeType===3){const frag=document.createDocumentFragment();
+       [...n.textContent].forEach(ch=>{const sp=document.createElement('span');sp.className='letter';sp.textContent=ch===' '?'\u00A0':ch;frag.appendChild(sp)});
+       node.replaceChild(frag,n);}
+     else if(n.nodeType===1&&n.tagName!=='BR')walk(n);})};
+   walk(h);
+ });
+ /* section reveals: spring + stagger children */
+ const seen=new WeakSet();
+ const io2=new IntersectionObserver(es=>es.forEach(e=>{
+   if(!e.isIntersecting||seen.has(e.target))return;seen.add(e.target);io2.unobserve(e.target);
+   const el=e.target;el.classList.add('anime-in','in');
+   anime({targets:el,opacity:[0,1],translateY:[56,0],scale:[.965,1],duration:1150,easing:spring});
+   const kids=el.querySelectorAll('.stat,.thumb,.row,.link,.pill,.letter');
+   if(kids.length)anime({targets:kids,opacity:[0,1],translateY:[34,0],rotateX:[14,0],scale:[.92,1],delay:anime.stagger(55,{start:140}),duration:950,easing:spring});
+   if(el.classList.contains('chartsec')){
+     anime({targets:'.grid2 .cell',scale:[0,1],opacity:[0,1],delay:anime.stagger(7,{grid:[52,7],from:'center'}),duration:620,easing:'easeOutElastic(1,.65)'});
+     anime({targets:'.goalbar i',width:['0%','23.3%'],duration:1600,delay:350,easing:'easeOutElastic(1,.8)'});
+     anime({targets:'.ring-fg',strokeDashoffset:[314,222],duration:1700,delay:250,easing:spring});
+     anime({targets:'.flame',scale:[1,1.22],rotate:[-5,5],duration:620,easing:'easeInOutSine',direction:'alternate',loop:true});
+   }
+ }),{threshold:.1});
+ document.querySelectorAll('.reveal').forEach(el=>{anime.set(el,{opacity:0});io2.observe(el)});
+ /* counter pop */
+ const cio2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){cio2.unobserve(e.target);
+   anime({targets:e.target,scale:[.6,1.18,1],duration:900,easing:spring});}}),{threshold:.6});
+ document.querySelectorAll('.count').forEach(el=>cio2.observe(el));
+ /* stack tilt + logo pop */
+ document.querySelectorAll('.thumb').forEach(card=>{
+   card.addEventListener('pointermove',ev=>{const r=card.getBoundingClientRect();
+     const x=(ev.clientX-r.left)/r.width-.5,y=(ev.clientY-r.top)/r.height-.5;
+     anime({targets:card,rotateY:x*20,rotateX:-y*18,translateY:-9,scale:1.045,duration:420,easing:'easeOutQuad'});
+     anime({targets:card.querySelector('.logo'),scale:1.18,rotate:x*10,translateY:-4,duration:420,easing:spring});});
+   card.addEventListener('pointerleave',()=>{
+     anime({targets:card,rotateY:0,rotateX:0,translateY:0,scale:1,duration:900,easing:'easeOutElastic(1,.55)'});
+     anime({targets:card.querySelector('.logo'),scale:1,rotate:0,translateY:0,duration:800,easing:spring});});
+ });
+ /* magnetic play + breathing pulse */
+ const play=document.querySelector('.play');
+ if(play){anime({targets:play,scale:[1,1.07],duration:1050,easing:'easeInOutSine',direction:'alternate',loop:true});
+  play.addEventListener('pointermove',ev=>{const r=play.getBoundingClientRect();
+   anime({targets:play,translateX:(ev.clientX-r.left-r.width/2)*.28,translateY:(ev.clientY-r.top-r.height/2)*.28,duration:380,easing:spring});});
+  play.addEventListener('pointerleave',()=>anime({targets:play,translateX:0,translateY:0,duration:850,easing:'easeOutElastic(1,.5)'}));}
+ /* theme toggle flip */
+ const tgl=document.getElementById('themeToggle');
+ if(tgl)tgl.addEventListener('click',()=>anime({targets:tgl,rotateY:[0,360],scale:[1,1.14,1],duration:720,easing:spring}));
+ /* avatar gentle float */
+ anime({targets:'.avatar',translateY:[0,-7],rotate:[-1,1],duration:2600,easing:'easeInOutSine',direction:'alternate',loop:true});
+})();
+</script>
+</body></html>
