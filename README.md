@@ -1,7 +1,9 @@
 <p align="center"><strong>Don't read my profile. Play it. Sound on, or you missed the point.</strong></p>
 
 <!-- Theme: black is active. To switch to pink-yellow, swap profile-black.svg with profile-pink-yellow.svg in the line below. -->
-<p align="center"><img src="assets/profile-black.svg" alt="Mashhood Ali — QA, AI Evaluation, Build" width="100%"></p>
+<p align="center"><a href="https://mashhood2019.github.io/MASHHOOD2019/"><img src="assets/profile-black.svg" alt="Mashhood Ali — QA, AI Evaluation, Build. Click to open the interactive profile" width="100%"></a></p>
+
+<p align="center"><a href="https://mashhood2019.github.io/MASHHOOD2019/"><strong>▶ OPEN THE INTERACTIVE PROFILE — video with sound, live chart, theme switch</strong></a></p>
 
 <a href="https://linkedin.com/in/mashhood-ali-514862296"><img src="assets/pill-linkedin.svg" height="48" alt="LinkedIn"></a> <a href="mailto:mashhoodalisahito95@gmail.com"><img src="assets/pill-email.svg" height="48" alt="Email"></a> <a href="https://github.com/MASHHOOD2019/qa-reports"><img src="assets/pill-qa-reports.svg" height="48" alt="QA reports"></a>
 
