@@ -314,7 +314,7 @@ video.intro{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-
 
 <!-- 1 · VIDEO FIRST -->
 <section class="glass shine video reveal" aria-label="Intro video">
- <div class="poster" id="poster"><video class="intro" id="introVideo" src="profile-video.mp4" playsinline controls preload="metadata"></video>
+ <div class="poster" id="poster"><video class="intro" id="introVideo" playsinline controls preload="metadata"></video>
   <div class="arch"></div><div class="hill"></div>
   <div class="vtop">
    <span class="pill"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span> SOUND ON</span>
@@ -525,6 +525,11 @@ function setTheme(t){document.body.dataset.theme=t;tgl.textContent=t==='black'?'
 try{const saved=localStorage.getItem('mh-theme');if(saved)setTheme(saved)}catch(e){}
 tgl.addEventListener('click',()=>setTheme(document.body.dataset.theme==='black'?'pink':'black'));
 const poster=document.getElementById('poster'),vid=document.getElementById('introVideo');
-document.querySelector('.play').addEventListener('click',()=>{poster.classList.add('playing');vid.muted=false;vid.play();});
+let vidReady=false;
+document.querySelector('.play').addEventListener('click',async()=>{poster.classList.add('playing');
+ if(!vidReady){const parts=[];for(let i=0;i<14;i++){const r=await fetch('video/part-'+String(i).padStart(2,'0')+'.txt');parts.push(await r.text());}
+ const bin=atob(parts.join(''));const bytes=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+ vid.src=URL.createObjectURL(new Blob([bytes],{type:'video/mp4'}));vidReady=true;}
+ vid.muted=false;vid.play();});
 vid.addEventListener('ended',()=>poster.classList.remove('playing'));
 </script></body></html>
