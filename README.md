@@ -2,7 +2,7 @@
 
 
 
-[![Play the video](assets/video-thumbnail.svg)](https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580)
+<a href="https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580"><img src="assets/profile-video.gif" alt="Play the video with sound"></a>
 
 https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580
 
