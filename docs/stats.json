@@ -1,5 +1,8 @@
 {
   "repos": 27,
+  "repos_total": 27,
+  "repos_public": 24,
+  "repos_private": 3,
   "followers": 7,
   "issues": 20,
   "contributions": 398,
@@ -47,8 +50,5 @@
       "TypeScript",
       2
     ]
-  ],
-  "repos_total": 27,
-  "repos_public": 24,
-  "repos_private": 3
+  ]
 }
