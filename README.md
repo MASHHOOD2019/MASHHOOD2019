@@ -1,4 +1,4 @@
-<strong>Don't read my profile. Play it. Sound on, or you missed the point.</strong>
+<img src="assets/headline-maroon.svg" alt="DON'T READ MY PROFILE. PLAY IT. SOUND ON, OR YOU MISSED THE POINT." width="100%">
 
 <a href="https://mashhood2019.github.io/MASHHOOD2019/profile-video-best.mp4"><img src="assets/profile-video.gif?v=22dec5" alt="Play the video with sound" width="100%"></a>
 
