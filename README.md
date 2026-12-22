@@ -2,6 +2,8 @@
 
 
 
+[![Play the video](assets/video-thumbnail.svg)](https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580)
+
 https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580
 
 
