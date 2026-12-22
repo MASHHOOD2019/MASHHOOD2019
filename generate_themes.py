@@ -128,8 +128,17 @@ def update_theme(svg, d):
                  f'Current streak {d["current_streak"]} day{"s" if d["current_streak"]!=1 else ""}', svg)
     svg = re.sub(r'Longest streak \d+ days[^<]*', f'Longest streak {d["longest_streak"]} days', svg)
     pct = min(100, round(d["current_streak"]/30*100))
-    svg = re.sub(r'Goal: 30-day streak · \d+/30 \(\d+%\)',
-                 f'Goal: 30-day streak · {d["current_streak"]}/30 ({pct}%)', svg)
+    svg = re.sub(r'Goal: 30-day streak[^<]*?\d+/30 \(\d+%\)',
+                 f'Goal: 30-day streak, {d["current_streak"]}/30 ({pct}%)', svg)
+    svg = re.sub(r'(>)\d+(</text><text[^>]*>DAY STREAK)',
+                 rf'\g<1>{d["current_streak"]}\g<2>', svg)
+    ring = round(327 * (1 - min(d["current_streak"],30)/30))
+    svg = re.sub(r'(<animate attributeName="stroke-dashoffset" from="327" to=")\d+(")',
+                 rf'\g<1>{ring}\g<2>', svg)
+    bar = round(840 * min(d["current_streak"],30)/30)
+    svg = re.sub(r'(<animate attributeName="width" from="0" to=")\d+(" dur="1.6s")',
+                 rf'\g<1>{bar}\g<2>', svg)
+    svg = svg.replace(' \u2014 ', ', ')
     svg = svg.replace('custom chart, live data in final', 'auto-updated every 6 hours')
     return svg
 
@@ -188,9 +197,10 @@ def main():
         d = load_cache()
     (ROOT/"assets").mkdir(exist_ok=True); (ROOT/"assets/headers").mkdir(exist_ok=True)
     (ROOT/"assets/pills").mkdir(exist_ok=True); (ROOT/"docs").mkdir(exist_ok=True)
-    for name in ("profile-black.svg","profile-pink-yellow.svg"):
+    for name in ("profile-black-30.svg","profile-pink-yellow-30.svg"):
         p = ROOT/"assets"/name
-        if p.exists(): p.write_text(update_theme(p.read_text(), d))
+        src = p if p.exists() else ROOT/"assets"/name.replace("-30.svg",".svg")
+        if src.exists(): p.write_text(update_theme(src.read_text(), d))
     (ROOT/"assets/profile-stats.svg").write_text(stats_card(d))
     for num,kick,title,acc in [("01","PROOF","Proof of work","#f7c3d6"),("02","STACK","Tech stack","#ffe08a"),
                                ("03","ACTIVITY","GitHub activity","#f7c3d6"),("04","CONNECT","Connect","#ffe08a")]:

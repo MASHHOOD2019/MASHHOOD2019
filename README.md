@@ -4,9 +4,9 @@
 
 https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580
 
-<img src="assets/profile-black.svg?v=22dec4" alt="ENG. Mashhood Ali, QA, AI evaluation, build" width="100%">
+<img src="assets/profile-black-30.svg" alt="ENG. Mashhood Ali, QA, AI evaluation, build" width="100%">
 
-<!-- Theme swap: replace profile-black.svg above with profile-pink-yellow.svg for the light pink/yellow theme. -->
+<!-- Theme swap: replace profile-black-30.svg above with profile-pink-yellow-30.svg for the light pink/yellow theme. -->
 
 <p align="center">
   <a href="https://mashhood2019.github.io/MASHHOOD2019/"><img src="assets/pills/pill-interactive-profile.svg?v=22dec4" height="48" alt="Interactive profile"></a>
