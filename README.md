@@ -1,6 +1,6 @@
 <strong>Don't read my profile. Play it. Sound on, or you missed the point.</strong>
 
-<a href="https://mashhood2019.github.io/MASHHOOD2019/"><img src="assets/profile-video.gif?v=22dec5" alt="Play the video with sound" width="100%"></a>
+<a href="https://mashhood2019.github.io/MASHHOOD2019/profile-video-best.mp4"><img src="assets/profile-video.gif?v=22dec5" alt="Play the video with sound" width="100%"></a>
 
 <img src="assets/profile-black-30.svg" alt="ENG. Mashhood Ali, QA, AI evaluation, build" width="1200" height="3062">
 
