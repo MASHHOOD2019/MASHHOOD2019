@@ -104,6 +104,11 @@ def fetch():
     if d["repos_total"] <= 0 or d["repos_total"] < d["repos_public"] or d["contributions"] <= 0: raise RuntimeError("zero stats refused")
     return d
 
+def no_long_dashes(text):
+    # Mashhood rule: long dashes read as AI written, keep them out of every output.
+    text = text.replace(" \u2014 ", ", ").replace(" \u2013 ", "-")
+    return text.replace("\u2014", ",").replace("\u2013", "-")
+
 def strip_placeholder(svg):
     svg = re.sub(r'<rect x="36" y="3242"[^>]*/>(?:<circle[^>]*/>){4}'
                  r'<text[^>]*>YOUR CARTOON BANNER STAYS HERE</text>'
@@ -138,7 +143,7 @@ def update_theme(svg, d):
     bar = round(840 * min(d["current_streak"],30)/30)
     svg = re.sub(r'(<animate attributeName="width" from="0" to=")\d+(" dur="1.6s")',
                  rf'\g<1>{bar}\g<2>', svg)
-    svg = svg.replace(' \u2014 ', ', ')
+    svg = no_long_dashes(svg)
     svg = svg.replace('custom chart, live data in final', 'auto-updated every 6 hours')
     # perf: no indefinite repaint animations on the tall SVG (mobile scroll lag)
     svg = re.sub(r'<circle[^>]*><animateMotion[^>]*/></circle>', '', svg)
@@ -205,15 +210,15 @@ def main():
         p = ROOT/"assets"/name
         src = p if p.exists() else ROOT/"assets"/name.replace("-30.svg",".svg")
         if src.exists(): p.write_text(update_theme(src.read_text(), d))
-    (ROOT/"assets/profile-stats.svg").write_text(stats_card(d))
+    (ROOT/"assets/profile-stats.svg").write_text(no_long_dashes(stats_card(d)))
     for num,kick,title,acc in [("01","PROOF","Proof of work","#f7c3d6"),("02","STACK","Tech stack","#ffe08a"),
                                ("03","ACTIVITY","GitHub activity","#f7c3d6"),("04","CONNECT","Connect","#ffe08a")]:
-        (ROOT/f'assets/headers/header-{kick.lower()}.svg').write_text(header(num,kick,title,acc))
+        (ROOT/f'assets/headers/header-{kick.lower()}.svg').write_text(no_long_dashes(header(num,kick,title,acc)))
     for label,fill,fg,stroke in [("LinkedIn","#f7c3d6","#0a0a0a","none"),("Email","#ffe08a","#0a0a0a","none"),
                                  ("QA reports","#0a0a0a","#ffffff","#f28bb4"),
                                  ("Interactive profile","#0a0a0a","#ffffff","#ffe08a")]:
         slug = label.lower().replace(" ","-")
-        (ROOT/f'assets/pills/pill-{slug}.svg').write_text(pill(label,fill,fg,stroke))
+        (ROOT/f'assets/pills/pill-{slug}.svg').write_text(no_long_dashes(pill(label,fill,fg,stroke)))
     (ROOT/"assets/profile-data.json").write_text(json.dumps(d,indent=2)+"\n")
     (ROOT/"docs/stats.json").write_text(json.dumps(d,indent=2)+"\n")
     readme = ROOT/"README.md"
@@ -223,7 +228,7 @@ def main():
                            for n,dt in d["recent"])
         tech = " · ".join(f'`{n}`' for n in STACK)
         t = replace_section(t,"RECENT",recent); t = replace_section(t,"TECH",tech)
-        readme.write_text(t)
+        readme.write_text(no_long_dashes(t))
     print("updated", d)
 
 if __name__ == "__main__": main()
