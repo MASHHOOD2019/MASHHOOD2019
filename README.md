@@ -2,7 +2,7 @@
 
 
 
-<a href="https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580"><img src="assets/profile-video.gif" alt="Play the video with sound"></a>
+<a href="https://mashhood2019.github.io/MASHHOOD2019/"><img src="assets/profile-video.gif" alt="Play the video with sound"></a>
 
 https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580
 
