@@ -101,14 +101,8 @@ def fetch():
                      longest_streak=longest)
     except Exception as e: print("contributions kept cache:", e)
     d["updated"] = date.today().isoformat()
-    if not d.get("followers"): d["followers"] = SEED["followers"]
-    if d["repos_total"] <= 0 or d["repos_total"] < d["repos_public"] or d["contributions"] <= 0 or d["followers"] <= 0: raise RuntimeError("zero stats refused")
+    if d["repos_total"] <= 0 or d["repos_total"] < d["repos_public"] or d["contributions"] <= 0: raise RuntimeError("zero stats refused")
     return d
-
-def no_long_dashes(text):
-    # Mashhood rule: long dashes read as AI written, keep them out of every output.
-    text = text.replace(" \u2014 ", ", ").replace(" \u2013 ", "-")
-    return text.replace("\u2014", ",").replace("\u2013", "-")
 
 def strip_placeholder(svg):
     svg = re.sub(r'<rect x="36" y="3242"[^>]*/>(?:<circle[^>]*/>){4}'
@@ -127,7 +121,7 @@ def update_theme(svg, d):
     pairs = [
              (r'(>)\d+(</text><text[^>]*>ISSUES FILED)', d["issues"]),
              (r'(>)\d+(</text><text[^>]*>CONTRIBUTIONS)', d["contributions"]),
-             (r'(>)\d+(</text><text[^>]*>FOLLOWERS)', d.get("followers") or SEED["followers"])]
+             (r'(>)\d+(</text><text[^>]*>FOLLOWERS)', d["followers"])]
     for pat, val in pairs: svg = re.sub(pat, rf'\g<1>{val}\g<2>', svg)
     svg = re.sub(r'\d+ in the last year', f'{d["contributions"]} in the last year', svg)
     svg = re.sub(r'Current streak \d+ days[^<]*',
@@ -144,8 +138,13 @@ def update_theme(svg, d):
     bar = round(840 * min(d["current_streak"],30)/30)
     svg = re.sub(r'(<animate attributeName="width" from="0" to=")\d+(" dur="1.6s")',
                  rf'\g<1>{bar}\g<2>', svg)
-    svg = no_long_dashes(svg)
+    svg = svg.replace(' \u2014 ', ', ')
     svg = svg.replace('custom chart, live data in final', 'auto-updated every 6 hours')
+    # perf: no indefinite repaint animations on the tall SVG (mobile scroll lag)
+    svg = re.sub(r'<circle[^>]*><animateMotion[^>]*/></circle>', '', svg)
+    svg = re.sub(r'<linearGradient id="shine".*?</linearGradient>', '', svg, flags=re.S)
+    svg = re.sub(r'<rect[^>]*fill="url\(#shine\)"[^>]*/>', '', svg)
+    if len(svg.encode()) > 180000: raise RuntimeError(f'theme SVG too large: {len(svg.encode())} bytes')
     return svg
 
 FONT = "Segoe UI, Helvetica, Arial, sans-serif"
@@ -156,8 +155,7 @@ def header(num, kicker, title, accent):
       f'<text x="44" y="52" font-family="ui-monospace,Consolas,monospace" font-size="30" '
       f'letter-spacing="4" fill="#f7c3d6">{num} / {kicker}</text>'
       f'<text x="44" y="104" font-family="{FONT}" font-size="46" font-weight="800" fill="#ffffff">{escape(title)}</text>'
-      f'<circle cx="842" cy="66" r="14" fill="#ffe08a"><animate attributeName="opacity" '
-      f'values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle></svg>')
+      f'<circle cx="842" cy="66" r="14" fill="#ffe08a"/></svg>')
 
 def pill(label, fill, fg, stroke="none"):
     w = 90 + len(label)*19
@@ -170,7 +168,7 @@ def pill(label, fill, fg, stroke="none"):
 
 def stats_card(d):
     tiles = [("CONTRIBUTIONS",d["contributions"],"#f7c3d6"),("TOTAL REPOS",d["repos_total"],"#ffe08a"),
-             ("ISSUES FILED",d["issues"],"#f7c3d6"),("FOLLOWERS",d.get("followers") or SEED["followers"],"#ffe08a"),
+             ("ISSUES FILED",d["issues"],"#f7c3d6"),("FOLLOWERS",d["followers"],"#ffe08a"),
              ("CURRENT STREAK",f'{d["current_streak"]}d',"#f7c3d6"),
              ("LONGEST STREAK",f'{d["longest_streak"]}d',"#ffe08a")]
     cells = ""
@@ -207,15 +205,15 @@ def main():
         p = ROOT/"assets"/name
         src = p if p.exists() else ROOT/"assets"/name.replace("-30.svg",".svg")
         if src.exists(): p.write_text(update_theme(src.read_text(), d))
-    (ROOT/"assets/profile-stats.svg").write_text(no_long_dashes(stats_card(d)))
+    (ROOT/"assets/profile-stats.svg").write_text(stats_card(d))
     for num,kick,title,acc in [("01","PROOF","Proof of work","#f7c3d6"),("02","STACK","Tech stack","#ffe08a"),
                                ("03","ACTIVITY","GitHub activity","#f7c3d6"),("04","CONNECT","Connect","#ffe08a")]:
-        (ROOT/f'assets/headers/header-{kick.lower()}.svg').write_text(no_long_dashes(header(num,kick,title,acc)))
+        (ROOT/f'assets/headers/header-{kick.lower()}.svg').write_text(header(num,kick,title,acc))
     for label,fill,fg,stroke in [("LinkedIn","#f7c3d6","#0a0a0a","none"),("Email","#ffe08a","#0a0a0a","none"),
                                  ("QA reports","#0a0a0a","#ffffff","#f28bb4"),
                                  ("Interactive profile","#0a0a0a","#ffffff","#ffe08a")]:
         slug = label.lower().replace(" ","-")
-        (ROOT/f'assets/pills/pill-{slug}.svg').write_text(no_long_dashes(pill(label,fill,fg,stroke)))
+        (ROOT/f'assets/pills/pill-{slug}.svg').write_text(pill(label,fill,fg,stroke))
     (ROOT/"assets/profile-data.json").write_text(json.dumps(d,indent=2)+"\n")
     (ROOT/"docs/stats.json").write_text(json.dumps(d,indent=2)+"\n")
     readme = ROOT/"README.md"
@@ -225,7 +223,7 @@ def main():
                            for n,dt in d["recent"])
         tech = " · ".join(f'`{n}`' for n in STACK)
         t = replace_section(t,"RECENT",recent); t = replace_section(t,"TECH",tech)
-        readme.write_text(no_long_dashes(t))
+        readme.write_text(t)
     print("updated", d)
 
 if __name__ == "__main__": main()
