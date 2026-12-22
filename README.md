@@ -29,10 +29,10 @@ https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580
 **Recently updated**
 
 <!-- AUTO:RECENT:START -->
-- **[code-foundry](https://github.com/MASHHOOD2019/code-foundry)**: updated 2026-12-22
-- **[auditdeck](https://github.com/MASHHOOD2019/auditdeck)**: updated 2026-12-19
-- **[galaxy-collision-simulator](https://github.com/MASHHOOD2019/galaxy-collision-simulator)**: updated 2026-12-18
-- **[launchproof](https://github.com/MASHHOOD2019/launchproof)**: updated 2026-12-15
+- **[code-foundry](https://github.com/MASHHOOD2019/code-foundry)** — updated 2026-12-22
+- **[profile-stats-action](https://github.com/MASHHOOD2019/profile-stats-action)** — updated 2026-12-20
+- **[auditdeck](https://github.com/MASHHOOD2019/auditdeck)** — updated 2026-12-19
+- **[galaxy-collision-simulator](https://github.com/MASHHOOD2019/galaxy-collision-simulator)** — updated 2026-12-18
 <!-- AUTO:RECENT:END -->
 
 <img src="assets/headers/header-stack.svg?v=22dec3" alt="Tech stack" width="100%">
@@ -46,7 +46,7 @@ https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580
 **Most used in my repos right now**
 
 <!-- AUTO:TECH:START -->
-`Python` · `HTML` · `C++` · `JavaScript` · `TypeScript`
+`C` · `C++` · `Python` · `JavaScript` · `HTML5` · `CSS3` · `GSAP` · `SQLite` · `Git` · `GitHub` · `TypeScript` · `React` · `FastAPI` · `Tailwind CSS` · `Electron` · `Node.js` · `Express` · `Vite` · `Rust` · `Tauri` · `OpenGL` · `SFML` · `CMake` · `Playwright` · `Supabase` · `Vercel` · `GitHub Actions` · `Docker` · `Linux` · `Ollama`
 <!-- AUTO:TECH:END -->
 
 <img src="assets/headers/header-activity.svg?v=22dec3" alt="GitHub activity" width="100%">
