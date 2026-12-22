@@ -1,23 +1,23 @@
 <strong>Don't read my profile. Play it. Sound on, or you missed the point.</strong>
 
-<a href="https://mashhood2019.github.io/MASHHOOD2019/"><img src="assets/profile-video.gif?v=22dec2" alt="Play the video with sound" width="100%"></a>
+<a href="https://mashhood2019.github.io/MASHHOOD2019/"><img src="assets/profile-video.gif?v=22dec3" alt="Play the video with sound" width="100%"></a>
 
 https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580
 
-<img src="assets/profile-black.svg?v=22dec2" alt="ENG. Mashhood Ali, QA, AI evaluation, build" width="100%">
+<img src="assets/profile-black.svg?v=22dec3" alt="ENG. Mashhood Ali, QA, AI evaluation, build" width="100%">
 
 <!-- Theme swap: replace profile-black.svg above with profile-pink-yellow.svg for the light pink/yellow theme. -->
 
 <p align="center">
-  <a href="https://mashhood2019.github.io/MASHHOOD2019/"><img src="assets/pills/pill-interactive-profile.svg?v=22dec2" height="48" alt="Interactive profile"></a>
-  <a href="https://www.linkedin.com/in/mashhood-ali-514862296"><img src="assets/pills/pill-linkedin.svg?v=22dec2" height="48" alt="LinkedIn"></a>
-  <a href="mailto:mashhoodalisahito95@gmail.com"><img src="assets/pills/pill-email.svg?v=22dec2" height="48" alt="Email"></a>
-  <a href="https://github.com/MASHHOOD2019/qa-reports"><img src="assets/pills/pill-qa-reports.svg?v=22dec2" height="48" alt="QA reports"></a>
+  <a href="https://mashhood2019.github.io/MASHHOOD2019/"><img src="assets/pills/pill-interactive-profile.svg?v=22dec3" height="48" alt="Interactive profile"></a>
+  <a href="https://www.linkedin.com/in/mashhood-ali-514862296"><img src="assets/pills/pill-linkedin.svg?v=22dec3" height="48" alt="LinkedIn"></a>
+  <a href="mailto:mashhoodalisahito95@gmail.com"><img src="assets/pills/pill-email.svg?v=22dec3" height="48" alt="Email"></a>
+  <a href="https://github.com/MASHHOOD2019/qa-reports"><img src="assets/pills/pill-qa-reports.svg?v=22dec3" height="48" alt="QA reports"></a>
 </p>
 
 **ENG. Mashhood Ali**, independent AI evaluation and QA specialist, Karachi, Pakistan. Open to remote work. I test AI outputs and web products, document what breaks with evidence, and build small systems that hold up.
 
-<img src="assets/headers/header-proof.svg?v=22dec2" alt="Proof of work" width="100%">
+<img src="assets/headers/header-proof.svg?v=22dec3" alt="Proof of work" width="100%">
 
 - **[qa-reports](https://github.com/MASHHOOD2019/qa-reports)**: sample audits and bug reports with reproduction steps.
 - **[Applied-Systems-DEV](https://github.com/MASHHOOD2019/Applied-Systems-DEV)**: telemetry logger and dashboard, secure local vault, QA bug tracker.
@@ -35,13 +35,13 @@ https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580
 - **[launchproof](https://github.com/MASHHOOD2019/launchproof)**: updated 2026-12-15
 <!-- AUTO:RECENT:END -->
 
-<img src="assets/headers/header-stack.svg?v=22dec2" alt="Tech stack" width="100%">
+<img src="assets/headers/header-stack.svg?v=22dec3" alt="Tech stack" width="100%">
 
 **QA and AI evaluation:** manual web and mobile testing, exploratory and functional testing, regression testing, UI/UX auditing, bug reporting, AI output evaluation, data annotation, technical writing.
 
-**Code:** C, C++, Python, JavaScript, HTML, CSS, SQL, GSAP, Git, GitHub.
+**Code:** C, C++, Python, JavaScript, TypeScript, HTML, CSS, SQL, GSAP, Git, GitHub, Node.js, Express, Rust, OpenGL, SFML, CMake, Playwright, Linux.
 
-**Building toward:** React, Electron, FastAPI, Tailwind CSS, Vite. Used in builds above, not claimed as mastered.
+**Building toward:** React, Electron, Tauri, FastAPI, Tailwind CSS, Vite, Supabase, Vercel, Docker, GitHub Actions, Ollama. Used in builds above, not claimed as mastered.
 
 **Most used in my repos right now**
 
@@ -49,18 +49,18 @@ https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580
 `Python` · `HTML` · `C++` · `JavaScript` · `TypeScript`
 <!-- AUTO:TECH:END -->
 
-<img src="assets/headers/header-activity.svg?v=22dec2" alt="GitHub activity" width="100%">
+<img src="assets/headers/header-activity.svg?v=22dec3" alt="GitHub activity" width="100%">
 
-<img src="assets/profile-stats.svg?v=22dec2" alt="GitHub stats, auto-updated every 6 hours" width="100%">
+<img src="assets/profile-stats.svg?v=22dec3" alt="GitHub stats, auto-updated every 6 hours" width="100%">
 
 **Experience:** AI Trainer / Quality Evaluator at Mindrift (remote). Software Intern at CodeAlpha. Front-end UI testing and freelance HR operations with Odoo, MS Office and Outlook.
 
-<img src="assets/headers/header-connect.svg?v=22dec2" alt="Connect" width="100%">
+<img src="assets/headers/header-connect.svg?v=22dec3" alt="Connect" width="100%">
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mashhood-ali-514862296"><img src="assets/pills/pill-linkedin.svg?v=22dec2" height="48" alt="LinkedIn"></a>
-  <a href="mailto:mashhoodalisahito95@gmail.com"><img src="assets/pills/pill-email.svg?v=22dec2" height="48" alt="Email"></a>
-  <a href="https://github.com/MASHHOOD2019/qa-reports"><img src="assets/pills/pill-qa-reports.svg?v=22dec2" height="48" alt="QA reports"></a>
+  <a href="https://www.linkedin.com/in/mashhood-ali-514862296"><img src="assets/pills/pill-linkedin.svg?v=22dec3" height="48" alt="LinkedIn"></a>
+  <a href="mailto:mashhoodalisahito95@gmail.com"><img src="assets/pills/pill-email.svg?v=22dec3" height="48" alt="Email"></a>
+  <a href="https://github.com/MASHHOOD2019/qa-reports"><img src="assets/pills/pill-qa-reports.svg?v=22dec3" height="48" alt="QA reports"></a>
 </p>
 
 <img src="assets/images/meme-banner.jpg" alt="Mashhood Ali cartoon banner" width="100%">
