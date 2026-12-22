@@ -4,7 +4,7 @@
 
 https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580
 
-<img src="assets/profile-black.svg?v=22dec2" alt="ENG. Mashhood Ali — QA, AI evaluation, build" width="100%">
+<img src="assets/profile-black.svg?v=22dec2" alt="ENG. Mashhood Ali, QA, AI evaluation, build" width="100%">
 
 <!-- Theme swap: replace profile-black.svg above with profile-pink-yellow.svg for the light pink/yellow theme. -->
 
@@ -15,24 +15,24 @@ https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580
   <a href="https://github.com/MASHHOOD2019/qa-reports"><img src="assets/pills/pill-qa-reports.svg?v=22dec2" height="48" alt="QA reports"></a>
 </p>
 
-**ENG. Mashhood Ali** — independent AI evaluation and QA specialist, Karachi, Pakistan. Open to remote work. I test AI outputs and web products, document what breaks with evidence, and build small systems that hold up.
+**ENG. Mashhood Ali**, independent AI evaluation and QA specialist, Karachi, Pakistan. Open to remote work. I test AI outputs and web products, document what breaks with evidence, and build small systems that hold up.
 
 <img src="assets/headers/header-proof.svg?v=22dec2" alt="Proof of work" width="100%">
 
-- **[qa-reports](https://github.com/MASHHOOD2019/qa-reports)** — sample audits and bug reports with reproduction steps.
-- **[Applied-Systems-DEV](https://github.com/MASHHOOD2019/Applied-Systems-DEV)** — telemetry logger and dashboard, secure local vault, QA bug tracker.
-- **[auditdeck](https://github.com/MASHHOOD2019/auditdeck)** — website audit tooling for QA checks.
-- **[launchproof](https://github.com/MASHHOOD2019/launchproof)** — launch-readiness checks before release.
-- **[galaxy-collision-simulator](https://github.com/MASHHOOD2019/galaxy-collision-simulator)** — Milky Way vs Andromeda, C++ and OpenGL compute. In progress, honest numbers in the repo.
-- **[code-foundry](https://github.com/MASHHOOD2019/code-foundry)** — one real program a day, C++ and Python.
+- **[qa-reports](https://github.com/MASHHOOD2019/qa-reports)**: sample audits and bug reports with reproduction steps.
+- **[Applied-Systems-DEV](https://github.com/MASHHOOD2019/Applied-Systems-DEV)**: telemetry logger and dashboard, secure local vault, QA bug tracker.
+- **[auditdeck](https://github.com/MASHHOOD2019/auditdeck)**: website audit tooling for QA checks.
+- **[launchproof](https://github.com/MASHHOOD2019/launchproof)**: launch-readiness checks before release.
+- **[galaxy-collision-simulator](https://github.com/MASHHOOD2019/galaxy-collision-simulator)**: Milky Way vs Andromeda, C++ and OpenGL compute. In progress, honest numbers in the repo.
+- **[code-foundry](https://github.com/MASHHOOD2019/code-foundry)**: one real program a day, C++ and Python.
 
 **Recently updated**
 
 <!-- AUTO:RECENT:START -->
-- **[code-foundry](https://github.com/MASHHOOD2019/code-foundry)** — updated 2026-12-22
-- **[auditdeck](https://github.com/MASHHOOD2019/auditdeck)** — updated 2026-12-19
-- **[galaxy-collision-simulator](https://github.com/MASHHOOD2019/galaxy-collision-simulator)** — updated 2026-12-18
-- **[launchproof](https://github.com/MASHHOOD2019/launchproof)** — updated 2026-12-15
+- **[code-foundry](https://github.com/MASHHOOD2019/code-foundry)**: updated 2026-12-22
+- **[auditdeck](https://github.com/MASHHOOD2019/auditdeck)**: updated 2026-12-19
+- **[galaxy-collision-simulator](https://github.com/MASHHOOD2019/galaxy-collision-simulator)**: updated 2026-12-18
+- **[launchproof](https://github.com/MASHHOOD2019/launchproof)**: updated 2026-12-15
 <!-- AUTO:RECENT:END -->
 
 <img src="assets/headers/header-stack.svg?v=22dec2" alt="Tech stack" width="100%">
