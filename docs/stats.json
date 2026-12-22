@@ -1,6 +1,6 @@
 {
-  "repos": 24,
-  "followers": 0,
+  "repos": 27,
+  "followers": 7,
   "issues": 20,
   "contributions": 398,
   "current_streak": 1,
@@ -47,5 +47,8 @@
       "TypeScript",
       2
     ]
-  ]
+  ],
+  "repos_total": 27,
+  "repos_public": 24,
+  "repos_private": 3
 }
