@@ -9,12 +9,13 @@ from pathlib import Path
 
 USER = "MASHHOOD2019"
 ROOT = Path(__file__).resolve().parent
-TOKEN = os.environ.get("PROFILE_STATS_TOKEN") or os.environ.get("GITHUB_TOKEN") or ""
+USER_TOKEN = os.environ.get("PROFILE_STATS_TOKEN") or ""
+TOKEN = USER_TOKEN or os.environ.get("GITHUB_TOKEN") or ""
 STACK = ["C","C++","Python","JavaScript","HTML5","CSS3","GSAP","SQLite","Git","GitHub",
          "TypeScript","React","FastAPI","Tailwind CSS","Electron","Node.js","Express","Vite",
          "Rust","Tauri","OpenGL","SFML","CMake","Playwright","Supabase","Vercel",
          "GitHub Actions","Docker","Linux","Ollama"]  # 30 tiles in theme SVGs; add only, never remove
-SEED = {"repos":24,"followers":7,"issues":20,"contributions":398,"current_streak":1,
+SEED = {"repos":27,"repos_total":27,"repos_public":24,"repos_private":3,"followers":7,"issues":20,"contributions":398,"current_streak":1,
         "longest_streak":24,"stars":1,"founders":7,"updated":"2026-12-22",
         "recent":[["code-foundry","2026-12-22"],["auditdeck","2026-12-19"],
                   ["galaxy-collision-simulator","2026-12-18"],["launchproof","2026-12-15"]],
@@ -36,16 +37,36 @@ def gql(query):
 
 def load_cache():
     p = ROOT/"assets/profile-data.json"
+    d = dict(SEED)
     if p.exists():
-        try: return {**SEED, **json.loads(p.read_text())}
+        try: d = {**SEED, **json.loads(p.read_text())}
         except Exception: pass
-    return dict(SEED)
+    # Old caches only had "repos" = public count; never let that shrink total.
+    d["repos_public"] = int(d.get("repos_public") or SEED["repos_public"])
+    d["repos_private"] = int(d.get("repos_private") if d.get("repos_private") is not None else SEED["repos_private"])
+    d["repos_total"] = max(int(d.get("repos_total") or 0), d["repos_public"] + d["repos_private"])
+    d["repos"] = d["repos_total"]
+    if not d.get("followers"): d["followers"] = SEED["followers"]
+    return d
 
 def fetch():
     d = load_cache()
     # REST public data works with the Actions token
     u = api(f"https://api.github.com/users/{USER}")
-    d["repos"] = u["public_repos"]; d["followers"] = u["followers"]
+    d["repos_public"] = int(u["public_repos"])
+    # Actions token cannot see private repos; only a user token can count total.
+    # Without it, total = live public + last known private, never public alone.
+    if USER_TOKEN:
+        try:
+            owned = api("https://api.github.com/user/repos?affiliation=owner&per_page=100")
+            mine = [r for r in owned if r["owner"]["login"].lower() == USER.lower()]
+            d["repos_private"] = sum(1 for r in mine if r["private"])
+            d["repos_public"] = sum(1 for r in mine if not r["private"])
+        except Exception as e: print("private repo count kept cache:", e)
+    d["repos_total"] = d["repos_public"] + int(d.get("repos_private") or 0)
+    d["repos"] = d["repos_total"]
+    if u.get("followers"): d["followers"] = u["followers"]
+    else: print("followers zero/unavailable, kept cache:", d.get("followers"))
     repos = api(f"https://api.github.com/users/{USER}/repos?type=owner&sort=pushed&per_page=100")
     pub = [r for r in repos if not r["private"] and not r["fork"]]
     d["stars"] = sum(r["stargazers_count"] for r in pub)
@@ -80,7 +101,7 @@ def fetch():
                      longest_streak=longest)
     except Exception as e: print("contributions kept cache:", e)
     d["updated"] = date.today().isoformat()
-    if d["repos"] <= 0 or d["contributions"] <= 0: raise RuntimeError("zero stats refused")
+    if d["repos_total"] <= 0 or d["repos_total"] < d["repos_public"] or d["contributions"] <= 0: raise RuntimeError("zero stats refused")
     return d
 
 def strip_placeholder(svg):
@@ -95,7 +116,9 @@ def strip_placeholder(svg):
 
 def update_theme(svg, d):
     svg = strip_placeholder(svg)
-    pairs = [(r'(>)\d+(</text><text[^>]*>PUBLIC REPOS)', d["repos"]),
+    svg = re.sub(r'(>)\d+(</text><text[^>]*>)(?:PUBLIC|TOTAL) REPOS',
+                 rf'\g<1>{d["repos_total"]}\g<2>TOTAL REPOS', svg)
+    pairs = [
              (r'(>)\d+(</text><text[^>]*>ISSUES FILED)', d["issues"]),
              (r'(>)\d+(</text><text[^>]*>CONTRIBUTIONS)', d["contributions"]),
              (r'(>)\d+(</text><text[^>]*>FOLLOWERS)', d["followers"])]
@@ -131,7 +154,7 @@ def pill(label, fill, fg, stroke="none"):
       f'font-weight="800" fill="{fg}">{escape(label)}</text></svg>')
 
 def stats_card(d):
-    tiles = [("CONTRIBUTIONS",d["contributions"],"#f7c3d6"),("PUBLIC REPOS",d["repos"],"#ffe08a"),
+    tiles = [("CONTRIBUTIONS",d["contributions"],"#f7c3d6"),("TOTAL REPOS",d["repos_total"],"#ffe08a"),
              ("ISSUES FILED",d["issues"],"#f7c3d6"),("FOLLOWERS",d["followers"],"#ffe08a"),
              ("CURRENT STREAK",f'{d["current_streak"]}d',"#f7c3d6"),
              ("LONGEST STREAK",f'{d["longest_streak"]}d',"#ffe08a")]
@@ -143,6 +166,7 @@ def stats_card(d):
           f'<text x="{x+28}" y="{y+82}" font-family="{FONT}" font-size="58" font-weight="800" fill="{color}">{val}</text>'
           f'<text x="{x+28}" y="{y+122}" font-family="{FONT}" font-size="28" letter-spacing="2" fill="#b8b8b8">{label}</text>')
     recent = "  ·  ".join(f'{escape(n)} {escape(dt)}' for n,dt in d["recent"][:3])
+    recent += f'  ·  {d["repos_public"]} public + {d["repos_private"]} private'
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560">'
       f'<title>GitHub activity, updated {d["updated"]}</title>'
       f'<rect width="900" height="560" rx="28" fill="#0a0a0a"/>'
@@ -181,7 +205,7 @@ def main():
     readme = ROOT/"README.md"
     if readme.exists():
         t = readme.read_text()
-        recent = "\n".join(f'- **[{n}](https://github.com/{USER}/{n})** — updated {dt}'
+        recent = "\n".join(f'- **[{n}](https://github.com/{USER}/{n})**: updated {dt}'
                            for n,dt in d["recent"])
         tech = " · ".join(f'`{n}`' for n in STACK)
         t = replace_section(t,"RECENT",recent); t = replace_section(t,"TECH",tech)
