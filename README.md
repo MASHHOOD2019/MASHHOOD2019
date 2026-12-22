@@ -2,6 +2,8 @@
 
 <img src="assets/headline-maroon.svg?v=22dec6" alt="DON'T READ MY PROFILE. PLAY IT. SOUND ON, OR YOU MISSED THE POINT." width="100%">
 
+<img src="assets/headline-maroon.svg?v=22dec6" alt="DON'T READ MY PROFILE. PLAY IT. SOUND ON, OR YOU MISSED THE POINT." width="100%">
+
 <a href="https://mashhood2019.github.io/MASHHOOD2019/profile-video-best.mp4"><img src="assets/profile-video.gif?v=22dec6" alt="Play the video with sound" width="100%"></a>
 
 <img src="assets/profile-black-30.svg?v=22dec6" alt="ENG. Mashhood Ali, QA, AI evaluation, build" width="1200" height="3062">
