@@ -105,10 +105,10 @@ def fetch():
     return d
 
 HEADLINE = "DON'T READ MY PROFILE. PLAY IT. SOUND ON, OR YOU MISSED THE POINT."
-HEADLINE_IMG = f'<img src="assets/headline-maroon.svg" alt="{HEADLINE}" width="100%">'
-HEADLINE_SVG = """<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-label="DON'T READ MY PROFILE. PLAY IT. SOUND ON, OR YOU MISSED THE POINT.">
-<text x="8" y="52" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="800" letter-spacing="0.5" fill="#800000">DON'T READ MY PROFILE. PLAY IT.</text>
-<text x="8" y="116" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="800" letter-spacing="0.5" fill="#800000">SOUND ON, OR YOU MISSED THE POINT.</text>
+HEADLINE_IMG = f'<img src="assets/headline-maroon.svg?v=22dec6" alt="{HEADLINE}" width="100%">'
+HEADLINE_SVG = """<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-label="DON'T READ MY PROFILE. PLAY IT. SOUND ON, OR YOU MISSED THE POINT.">
+<text x="8" y="56" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="900" letter-spacing="0" fill="#800000" stroke="#800000" stroke-width="1.4">DON'T READ MY PROFILE. PLAY IT.</text>
+<text x="8" y="124" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="900" letter-spacing="0" fill="#800000" stroke="#800000" stroke-width="1.4">SOUND ON, OR YOU MISSED THE POINT.</text>
 </svg>
 """
 
@@ -118,6 +118,16 @@ def ensure_headline(text):
     if pat.search(text):
         return pat.sub(HEADLINE_IMG, text, count=1)
     return HEADLINE_IMG + "\n\n" + text
+
+
+MAROON = "#800000"
+PINK_HEXES = ["#e58bb0","#b95d87","#f7c3d6","#f28bb4","#e7548c","#c2185b","#8a2f52",
+              "#f3cddc","#f2b8cf","#d77fa5","#ffd9e8","#ffeef5","#ffc7dc"]
+def maroonize(text):
+    # Mashhood rule 22 Dec: wherever pink was used, same #800000 dark maroon.
+    for p in PINK_HEXES:
+        text = re.sub(re.escape(p), MAROON, text, flags=re.I)
+    return text
 
 
 def no_long_dashes(text):
@@ -159,7 +169,7 @@ def update_theme(svg, d):
     bar = round(840 * min(d["current_streak"],30)/30)
     svg = re.sub(r'(<animate attributeName="width" from="0" to=")\d+(" dur="1.6s")',
                  rf'\g<1>{bar}\g<2>', svg)
-    svg = no_long_dashes(svg)
+    svg = maroonize(no_long_dashes(svg))
     svg = svg.replace('custom chart, live data in final', 'auto-updated every 6 hours')
     # perf: no indefinite repaint animations on the tall SVG (mobile scroll lag)
     svg = re.sub(r'<circle[^>]*><animateMotion[^>]*/></circle>', '', svg)
@@ -174,7 +184,7 @@ def header(num, kicker, title, accent):
       f'<title>{escape(title)}</title><rect width="900" height="132" rx="24" fill="#0a0a0a"/>'
       f'<rect width="10" height="132" fill="{accent}"/>'
       f'<text x="44" y="52" font-family="ui-monospace,Consolas,monospace" font-size="30" '
-      f'letter-spacing="4" fill="#f7c3d6">{num} / {kicker}</text>'
+      f'letter-spacing="4" fill="#800000">{num} / {kicker}</text>'
       f'<text x="44" y="104" font-family="{FONT}" font-size="46" font-weight="800" fill="#ffffff">{escape(title)}</text>'
       f'<circle cx="842" cy="66" r="14" fill="#ffe08a"/></svg>')
 
@@ -188,9 +198,9 @@ def pill(label, fill, fg, stroke="none"):
       f'font-weight="800" fill="{fg}">{escape(label)}</text></svg>')
 
 def stats_card(d):
-    tiles = [("CONTRIBUTIONS",d["contributions"],"#f7c3d6"),("TOTAL REPOS",d["repos_total"],"#ffe08a"),
-             ("ISSUES FILED",d["issues"],"#f7c3d6"),("FOLLOWERS",d["followers"],"#ffe08a"),
-             ("CURRENT STREAK",f'{d["current_streak"]}d',"#f7c3d6"),
+    tiles = [("CONTRIBUTIONS",d["contributions"],"#800000"),("TOTAL REPOS",d["repos_total"],"#ffe08a"),
+             ("ISSUES FILED",d["issues"],"#800000"),("FOLLOWERS",d["followers"],"#ffe08a"),
+             ("CURRENT STREAK",f'{d["current_streak"]}d',"#800000"),
              ("LONGEST STREAK",f'{d["longest_streak"]}d',"#ffe08a")]
     cells = ""
     for i,(label,val,color) in enumerate(tiles):
@@ -206,7 +216,7 @@ def stats_card(d):
       f'<rect width="900" height="560" rx="28" fill="#0a0a0a"/>'
       f'<text x="36" y="66" font-family="{FONT}" font-size="40" font-weight="800" fill="#ffffff">GitHub activity</text>'
       f'<text x="864" y="66" text-anchor="end" font-family="{FONT}" font-size="28" fill="#b8b8b8">updated {d["updated"]}</text>'
-      f'{cells}<text x="36" y="516" font-family="{FONT}" font-size="28" fill="#f7c3d6">Recent: {recent}</text></svg>')
+      f'{cells}<text x="36" y="516" font-family="{FONT}" font-size="28" fill="#800000">Recent: {recent}</text></svg>')
 
 def replace_section(text, name, body):
     pat = re.compile(rf'(<!-- AUTO:{name}:START -->).*?(<!-- AUTO:{name}:END -->)', re.S)
@@ -226,16 +236,16 @@ def main():
         p = ROOT/"assets"/name
         src = p if p.exists() else ROOT/"assets"/name.replace("-30.svg",".svg")
         if src.exists(): p.write_text(update_theme(src.read_text(), d))
-    (ROOT/"assets/profile-stats.svg").write_text(no_long_dashes(stats_card(d)))
+    (ROOT/"assets/profile-stats.svg").write_text(maroonize(no_long_dashes(stats_card(d))))
     (ROOT/"assets/headline-maroon.svg").write_text(HEADLINE_SVG)
-    for num,kick,title,acc in [("01","PROOF","Proof of work","#f7c3d6"),("02","STACK","Tech stack","#ffe08a"),
-                               ("03","ACTIVITY","GitHub activity","#f7c3d6"),("04","CONNECT","Connect","#ffe08a")]:
-        (ROOT/f'assets/headers/header-{kick.lower()}.svg').write_text(no_long_dashes(header(num,kick,title,acc)))
-    for label,fill,fg,stroke in [("LinkedIn","#f7c3d6","#0a0a0a","none"),("Email","#ffe08a","#0a0a0a","none"),
-                                 ("QA reports","#0a0a0a","#ffffff","#f28bb4"),
+    for num,kick,title,acc in [("01","PROOF","Proof of work","#800000"),("02","STACK","Tech stack","#ffe08a"),
+                               ("03","ACTIVITY","GitHub activity","#800000"),("04","CONNECT","Connect","#ffe08a")]:
+        (ROOT/f'assets/headers/header-{kick.lower()}.svg').write_text(maroonize(no_long_dashes(header(num,kick,title,acc))))
+    for label,fill,fg,stroke in [("LinkedIn","#800000","#ffffff","none"),("Email","#ffe08a","#0a0a0a","none"),
+                                 ("QA reports","#0a0a0a","#ffffff","#800000"),
                                  ("Interactive profile","#0a0a0a","#ffffff","#ffe08a")]:
         slug = label.lower().replace(" ","-")
-        (ROOT/f'assets/pills/pill-{slug}.svg').write_text(no_long_dashes(pill(label,fill,fg,stroke)))
+        (ROOT/f'assets/pills/pill-{slug}.svg').write_text(maroonize(no_long_dashes(pill(label,fill,fg,stroke))))
     (ROOT/"assets/profile-data.json").write_text(json.dumps(d,indent=2)+"\n")
     (ROOT/"docs/stats.json").write_text(json.dumps(d,indent=2)+"\n")
     readme = ROOT/"README.md"
