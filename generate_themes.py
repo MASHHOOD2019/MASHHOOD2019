@@ -101,7 +101,8 @@ def fetch():
                      longest_streak=longest)
     except Exception as e: print("contributions kept cache:", e)
     d["updated"] = date.today().isoformat()
-    if d["repos_total"] <= 0 or d["repos_total"] < d["repos_public"] or d["contributions"] <= 0: raise RuntimeError("zero stats refused")
+    if not d.get("followers"): d["followers"] = SEED["followers"]
+    if d["repos_total"] <= 0 or d["repos_total"] < d["repos_public"] or d["contributions"] <= 0 or d["followers"] <= 0: raise RuntimeError("zero stats refused")
     return d
 
 def strip_placeholder(svg):
@@ -121,7 +122,7 @@ def update_theme(svg, d):
     pairs = [
              (r'(>)\d+(</text><text[^>]*>ISSUES FILED)', d["issues"]),
              (r'(>)\d+(</text><text[^>]*>CONTRIBUTIONS)', d["contributions"]),
-             (r'(>)\d+(</text><text[^>]*>FOLLOWERS)', d["followers"])]
+             (r'(>)\d+(</text><text[^>]*>FOLLOWERS)', d.get("followers") or SEED["followers"])]
     for pat, val in pairs: svg = re.sub(pat, rf'\g<1>{val}\g<2>', svg)
     svg = re.sub(r'\d+ in the last year', f'{d["contributions"]} in the last year', svg)
     svg = re.sub(r'Current streak \d+ days[^<]*',
@@ -164,7 +165,7 @@ def pill(label, fill, fg, stroke="none"):
 
 def stats_card(d):
     tiles = [("CONTRIBUTIONS",d["contributions"],"#f7c3d6"),("TOTAL REPOS",d["repos_total"],"#ffe08a"),
-             ("ISSUES FILED",d["issues"],"#f7c3d6"),("FOLLOWERS",d["followers"],"#ffe08a"),
+             ("ISSUES FILED",d["issues"],"#f7c3d6"),("FOLLOWERS",d.get("followers") or SEED["followers"],"#ffe08a"),
              ("CURRENT STREAK",f'{d["current_streak"]}d',"#f7c3d6"),
              ("LONGEST STREAK",f'{d["longest_streak"]}d',"#ffe08a")]
     cells = ""
