@@ -177,7 +177,7 @@ def main():
     readme = ROOT/"README.md"
     if readme.exists():
         t = readme.read_text()
-        recent = "\n".join(f'- **[{n}](https://github.com/{USER}/{n})** — updated {dt}'
+        recent = "\n".join(f'- **[{n}](https://github.com/{USER}/{n})**: updated {dt}'
                            for n,dt in d["recent"])
         tech = " · ".join(f'`{n}`' for n,_ in d["languages"])
         t = replace_section(t,"RECENT",recent); t = replace_section(t,"TECH",tech)
