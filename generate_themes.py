@@ -114,9 +114,12 @@ HEADLINE_SVG = """<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1
 
 def ensure_headline(text):
     # Mashhood rule: headline stays capital bold maroon #800000 via SVG asset.
-    pat = re.compile(r"<strong>Don'?t read my profile\..*?</strong>|<img src=\"assets/headline-maroon\.svg\"[^>]*>", re.I)
+    # Match the cache-busted src too, and collapse duplicates: a pattern that
+    # missed ?v=22dec6 re-added the headline on every Actions run.
+    pat = re.compile(r"<strong>Don'?t read my profile\..*?</strong>|<img src=\"assets/headline-maroon\.svg[^\"]*\"[^>]*>", re.I)
     if pat.search(text):
-        return pat.sub(HEADLINE_IMG, text, count=1)
+        text = pat.sub(HEADLINE_IMG, text)
+        return re.sub(r"(?:" + re.escape(HEADLINE_IMG) + r"\n\n)+", HEADLINE_IMG + "\n\n", text)
     return HEADLINE_IMG + "\n\n" + text
 
 
