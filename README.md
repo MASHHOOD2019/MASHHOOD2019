@@ -4,6 +4,8 @@
 
 <img src="assets/headline-maroon.svg?v=22dec6" alt="DON'T READ MY PROFILE. PLAY IT. SOUND ON, OR YOU MISSED THE POINT." width="100%">
 
+<img src="assets/headline-maroon.svg?v=22dec6" alt="DON'T READ MY PROFILE. PLAY IT. SOUND ON, OR YOU MISSED THE POINT." width="100%">
+
 <a href="https://mashhood2019.github.io/MASHHOOD2019/profile-video-best.mp4"><img src="assets/profile-video.gif?v=22dec6" alt="Play the video with sound" width="100%"></a>
 
 <img src="assets/profile-black-30.svg?v=22dec6" alt="ENG. Mashhood Ali, QA, AI evaluation, build" width="1200" height="3062">
@@ -34,7 +36,7 @@ https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580
 **Recently updated**
 
 <!-- AUTO:RECENT:START -->
-- **[code-foundry](https://github.com/MASHHOOD2019/code-foundry)**: updated 2026-12-22
+- **[code-foundry](https://github.com/MASHHOOD2019/code-foundry)**: updated 2026-12-23
 - **[profile-stats-action](https://github.com/MASHHOOD2019/profile-stats-action)**: updated 2026-12-20
 - **[auditdeck](https://github.com/MASHHOOD2019/auditdeck)**: updated 2026-12-19
 - **[galaxy-collision-simulator](https://github.com/MASHHOOD2019/galaxy-collision-simulator)**: updated 2026-12-18
