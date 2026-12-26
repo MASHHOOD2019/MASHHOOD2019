@@ -29,10 +29,10 @@ https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580
 **Recently updated**
 
 <!-- AUTO:RECENT:START -->
-- **[FastApi.Web.Engineering.Days.46.To.50](https://github.com/MASHHOOD2019/FastApi.Web.Engineering.Days.46.To.50)**: updated 2026-12-26
-- **[Python.Production.Utilities.Days.46.To.50](https://github.com/MASHHOOD2019/Python.Production.Utilities.Days.46.To.50)**: updated 2026-12-25
-- **[Ai.Automation.Engineering.Days.46.To.50](https://github.com/MASHHOOD2019/Ai.Automation.Engineering.Days.46.To.50)**: updated 2026-12-25
-- **[Sql.Database.Engineering.Days.46.To.50](https://github.com/MASHHOOD2019/Sql.Database.Engineering.Days.46.To.50)**: updated 2026-12-25
+- **[Rust.Systems.Engineering.Days.46.To.50](https://github.com/MASHHOOD2019/Rust.Systems.Engineering.Days.46.To.50)**: updated 2026-12-26
+- **[TypeScript.Product.Engineering.Days.46.To.50](https://github.com/MASHHOOD2019/TypeScript.Product.Engineering.Days.46.To.50)**: updated 2026-12-26
+- **[Qa.Testing.Engineering.Days.46.To.50](https://github.com/MASHHOOD2019/Qa.Testing.Engineering.Days.46.To.50)**: updated 2026-12-26
+- **[Linux.Systems.Automation.Days.46.To.50](https://github.com/MASHHOOD2019/Linux.Systems.Automation.Days.46.To.50)**: updated 2026-12-26
 <!-- AUTO:RECENT:END -->
 
 <img src="assets/headers/header-stack.svg?v=22dec6" alt="Tech stack" width="900" height="132" loading="lazy" decoding="async">

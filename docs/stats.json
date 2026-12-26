@@ -1,7 +1,7 @@
 {
-  "repos": 36,
-  "repos_total": 36,
-  "repos_public": 33,
+  "repos": 38,
+  "repos_total": 38,
+  "repos_public": 35,
   "repos_private": 3,
   "followers": 7,
   "issues": 20,
@@ -13,26 +13,26 @@
   "updated": "2026-12-26",
   "recent": [
     [
-      "FastApi.Web.Engineering.Days.46.To.50",
+      "Rust.Systems.Engineering.Days.46.To.50",
       "2026-12-26"
     ],
     [
-      "Python.Production.Utilities.Days.46.To.50",
-      "2026-12-25"
+      "TypeScript.Product.Engineering.Days.46.To.50",
+      "2026-12-26"
     ],
     [
-      "Ai.Automation.Engineering.Days.46.To.50",
-      "2026-12-25"
+      "Qa.Testing.Engineering.Days.46.To.50",
+      "2026-12-26"
     ],
     [
-      "Sql.Database.Engineering.Days.46.To.50",
-      "2026-12-25"
+      "Linux.Systems.Automation.Days.46.To.50",
+      "2026-12-26"
     ]
   ],
   "languages": [
     [
       "Python",
-      11
+      12
     ],
     [
       "C++",
@@ -48,7 +48,7 @@
     ],
     [
       "TypeScript",
-      2
+      3
     ]
   ]
 }
