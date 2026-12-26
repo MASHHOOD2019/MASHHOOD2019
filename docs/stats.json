@@ -10,8 +10,12 @@
   "longest_streak": 24,
   "stars": 1,
   "founders": 7,
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "recent": [
+    [
+      "FastApi.Web.Engineering.Days.46.To.50",
+      "2026-12-26"
+    ],
     [
       "Python.Production.Utilities.Days.46.To.50",
       "2026-12-25"
@@ -22,10 +26,6 @@
     ],
     [
       "Sql.Database.Engineering.Days.46.To.50",
-      "2026-12-25"
-    ],
-    [
-      "JavaScript.Resilient.Systems.Days.46.To.50",
       "2026-12-25"
     ]
   ],
@@ -44,7 +44,7 @@
     ],
     [
       "JavaScript",
-      3
+      4
     ],
     [
       "TypeScript",
