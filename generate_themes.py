@@ -235,7 +235,8 @@ def main():
         d = load_cache()
     (ROOT/"assets").mkdir(exist_ok=True); (ROOT/"assets/headers").mkdir(exist_ok=True)
     (ROOT/"assets/pills").mkdir(exist_ok=True); (ROOT/"docs").mkdir(exist_ok=True)
-    for name in ("profile-black-30.svg","profile-pink-yellow-30.svg"):
+    for name in ("profile-black.svg","profile-pink-yellow.svg",
+                 "profile-black-30.svg","profile-pink-yellow-30.svg"):
         p = ROOT/"assets"/name
         src = p if p.exists() else ROOT/"assets"/name.replace("-30.svg",".svg")
         if src.exists(): p.write_text(update_theme(src.read_text(), d))
