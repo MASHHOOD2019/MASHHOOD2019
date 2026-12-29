@@ -159,7 +159,7 @@ def update_theme(svg, d):
              (r'(>)\d+(</text><text[^>]*>FOLLOWERS)', d["followers"])]
     for pat, val in pairs: svg = re.sub(pat, rf'\g<1>{val}\g<2>', svg)
     svg = re.sub(r'\d+ in the last year', f'{d["contributions"]} in the last year', svg)
-    svg = re.sub(r'Current streak \d+ days[^<]*',
+    svg = re.sub(r'Current streak \d+ days?[^<]*',
                  f'Current streak {d["current_streak"]} day{"s" if d["current_streak"]!=1 else ""}', svg)
     svg = re.sub(r'Longest streak \d+ days[^<]*', f'Longest streak {d["longest_streak"]} days', svg)
     pct = min(100, round(d["current_streak"]/30*100))
@@ -174,6 +174,10 @@ def update_theme(svg, d):
     svg = re.sub(r'(<animate attributeName="width" from="0" to=")\d+(" dur="1.6s")',
                  rf'\g<1>{bar}\g<2>', svg)
     for old,new in [(">code-foundry</text>",">12-track daily engineering</text>"),("One real program a day, the daily streak, kept honest.","Day 51 done. Report, tests and screenshot in every repo."),("Milky Way vs Andromeda, simulated in OpenGL compute.","cleanyourtv merged. Four AI genre PRs under review."),(">OOP PROJECT</text>",">MERGED PR</text>"),("Pre-launch QA checks so founders ship without the 2am bug.","OpenGL galaxy simulation and pre-launch QA checks.")]: svg = svg.replace(old,new,1)
+    # 12-track practice day: Day 51 on 2026-12-29, one per day after that.
+    day_num = 51 + (date.today() - date(2026, 12, 29)).days
+    if day_num >= 51:
+        svg = re.sub(r'Day \d+ done\.', f'Day {day_num} done.', svg)
     svg = maroonize(no_long_dashes(svg))
     svg = svg.replace('custom chart, live data in final', 'auto-updated every 6 hours')
     # perf: no indefinite repaint animations on the tall SVG (mobile scroll lag)
@@ -242,6 +246,19 @@ def main():
         p = ROOT/"assets"/name
         src = p if p.exists() else ROOT/"assets"/name.replace("-30.svg",".svg")
         if src.exists(): p.write_text(update_theme(src.read_text(), d))
+    # Clickable slices are crops (viewBox) of the black theme body. Regenerate
+    # every slice from the updated theme so numbers never go stale in slices,
+    # preserving each slice header (its crop) exactly.
+    black = ROOT/"assets/profile-black-30.svg"
+    slices_dir = ROOT/"assets/slices"
+    if black.exists() and slices_dir.exists():
+        body = black.read_text()
+        body = body[body.find("><defs>")+1:]
+        for slice_path in sorted(slices_dir.glob("*.svg")):
+            old_slice = slice_path.read_text()
+            slice_header = old_slice[:old_slice.find("><defs>")+1]
+            if slice_header and body:
+                slice_path.write_text(slice_header + body)
     (ROOT/"assets/profile-stats.svg").write_text(maroonize(no_long_dashes(stats_card(d))))
     (ROOT/"assets/headline-maroon.svg").write_text(HEADLINE_SVG)
     for num,kick,title,acc in [("01","PROOF","Proof of work","#800000"),("02","STACK","Tech stack","#ffe08a"),
@@ -261,7 +278,22 @@ def main():
                            for n,dt in d["recent"])
         tech = " · ".join(f'`{n}`' for n in STACK)
         t = replace_section(t,"RECENT",recent); t = replace_section(t,"TECH",tech)
-        readme.write_text(no_long_dashes(ensure_headline(t)))
+        t = ensure_headline(t)
+        # Practice day in README text follows the same anchor as the SVGs.
+        day_num = 51 + (date.today() - date(2026, 12, 29)).days
+        if day_num >= 51:
+            block = ((day_num - 1) // 5) * 5 + 1
+            t = re.sub(r'Day \d+ and counting', f'Day {day_num} and counting', t)
+            t = re.sub(r'currently at Day \d+-\d+', f'currently at Day {block}-{block+4}', t)
+        # Cache bust every asset image whenever the data changes, otherwise
+        # the GitHub app keeps serving the old SVG from its image cache.
+        cache_key = f'{d["updated"].replace("-", "")}-{d["repos_total"]}-{d["contributions"]}'
+        t = re.sub(r'(assets/[^"\s]+?)\?v=[A-Za-z0-9-]+', rf'\g<1>?v={cache_key}', t)
+        # Cartoon banner is always the actual last line of the README.
+        banner = re.search(r'<img src="assets/images/meme-banner\.jpg"[^>]*>', t)
+        if banner:
+            t = t.replace(banner.group(0), "").rstrip() + "\n\n" + banner.group(0) + "\n"
+        readme.write_text(no_long_dashes(t))
     print("updated", d)
 
 if __name__ == "__main__": main()
