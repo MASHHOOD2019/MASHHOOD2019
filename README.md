@@ -2,7 +2,7 @@
 
 <a href="https://mashhood2019.github.io/MASHHOOD2019/profile-video-best.mp4"><img src="assets/profile-video.gif?v=22dec6" alt="Play the video with sound" width="100%"></a>
 
-<img src="assets/profile-black-30.svg?v=29declogo" alt="ENG. Mashhood Ali, QA, AI evaluation, build" width="1200" height="3374">
+<p align="center"><img src="assets/slices/top.svg?v=29declogo" alt="ENG. Mashhood Ali, QA, AI evaluation, build" width="100%"><img src="assets/slices/projects-header.svg?v=29declogo" alt="Projects worth opening" width="100%"><a href="https://github.com/MASHHOOD2019/galaxy-collision-simulator"><img src="assets/slices/project-galaxy.svg?v=29declogo" alt="galaxy-collision-simulator" width="35%"></a><a href="https://github.com/MASHHOOD2019?tab=repositories&q=Days.51.To.55"><img src="assets/slices/project-12track.svg?v=29declogo" alt="12-track engineering" width="29.3%"></a><a href="https://github.com/MASHHOOD2019/launchproof"><img src="assets/slices/project-launchproof.svg?v=29declogo" alt="launchproof" width="35.7%"></a><img src="assets/slices/find-header.svg?v=29declogo" alt="Find me elsewhere" width="100%"><a href="https://www.linkedin.com/in/mashhood-ali-514862296"><img src="assets/slices/find-linkedin.svg?v=29declogo" alt="LinkedIn" width="35%"></a><a href="mailto:mashhoodalisahito95@gmail.com"><img src="assets/slices/find-email.svg?v=29declogo" alt="Email" width="29.3%"></a><a href="https://github.com/MASHHOOD2019/qa-reports"><img src="assets/slices/find-qa.svg?v=29declogo" alt="QA reports" width="35.7%"></a><img src="assets/slices/footer.svg?v=29declogo" alt="Breaking things that matter" width="100%"></p>
 
 https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580
 
