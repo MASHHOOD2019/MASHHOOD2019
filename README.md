@@ -15,7 +15,7 @@ https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580
   <a href="https://github.com/MASHHOOD2019/qa-reports"><img src="assets/pills/pill-qa-reports.svg?v=22dec6" width="140" height="48" loading="lazy" decoding="async" alt="QA reports"></a>
 </p>
 
-**ENG. Mashhood Ali**, independent AI evaluation and QA specialist, Karachi, Pakistan. Open to remote work. I test AI outputs and web products, document what breaks with evidence, and build small systems that hold up.
+**ENG. Mashhood Ali**, independent AI evaluation and QA specialist, Karachi, Pakistan. Open to remote work. I build AI systems for a living: I test AI outputs and web products, document what breaks with evidence, and build systems that hold up in the real world, from factory floors to agent harnesses.
 
 <img src="assets/headers/header-proof.svg?v=22dec6" alt="Proof of work" width="900" height="132" loading="lazy" decoding="async">
 
@@ -24,7 +24,9 @@ https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580
 - **[auditdeck](https://github.com/MASHHOOD2019/auditdeck)**: website audit tooling for QA checks.
 - **[launchproof](https://github.com/MASHHOOD2019/launchproof)**: launch-readiness checks before release.
 - **[galaxy-collision-simulator](https://github.com/MASHHOOD2019/galaxy-collision-simulator)**: Milky Way vs Andromeda, C++ and OpenGL compute. In progress, honest numbers in the repo.
-- **[code-foundry](https://github.com/MASHHOOD2019/code-foundry)**: one real program a day, C++ and Python.
+- **[code-foundry](https://github.com/MASHHOOD2019/code-foundry)**: where the daily build practice started.
+- **Daily engineering practice, 12 tracks**: every day I ship tested, researched programs across C++, Python, JavaScript, SQL, AI automation, TypeScript, FastAPI/React, C/embedded, Linux/shell, QA testing, Rust and AI cyber defence. Five-day repo blocks, report-style README, screenshot and passing tests in every repo. Day 51 and counting.
+- **Open source**: merged contributor to [cleanyourtv](https://github.com/Gathin23/cleanyourtv/pull/5344). Open pull requests in AI model inference, agent assistants, agent harnesses and security tooling, two fresh contributions a day.
 
 **Recently updated**
 
@@ -39,9 +41,11 @@ https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580
 
 **QA and AI evaluation:** manual web and mobile testing, exploratory and functional testing, regression testing, UI/UX auditing, bug reporting, AI output evaluation, data annotation, technical writing.
 
-**Code:** C, C++, Python, JavaScript, TypeScript, HTML, CSS, SQL, GSAP, Git, GitHub, Node.js, Express, Rust, OpenGL, SFML, CMake, Playwright, Linux.
+**Code:** C, C++, Python, JavaScript, TypeScript, HTML, CSS, SQL, GSAP, Git, GitHub, Node.js, Express, Rust, OpenGL, SFML, CMake, Playwright, Linux, shell scripting.
 
-**Building toward:** React, Electron, Tauri, FastAPI, Tailwind CSS, Vite, Supabase, Vercel, Docker, GitHub Actions, Ollama. Used in builds above, not claimed as mastered.
+**Building toward:** React, Electron, Tauri, FastAPI, Tailwind CSS, Vite, Supabase, Vercel, Docker, GitHub Actions, Ollama, AI cyber defence (agent honeypots, prompt-injection guards, threat detection). Used in builds above, not claimed as mastered.
+
+**Direction:** real-world industrial AI. Self-improving AI apps with their own data, service as software (sell the result, not the tool), physical AI for factories and machines, and cybersecurity for AI agents.
 
 **Most used in my repos right now**
 
