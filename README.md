@@ -2,7 +2,7 @@
 
 <a href="https://mashhood2019.github.io/MASHHOOD2019/profile-video-best.mp4"><img src="assets/profile-video.gif?v=22dec6" alt="Play the video with sound" width="100%"></a>
 
-<img src="assets/profile-black-30.svg?v=22dec6" alt="ENG. Mashhood Ali, QA, AI evaluation, build" width="1200" height="3062">
+<img src="assets/profile-black-30.svg?v=22dec6" alt="ENG. Mashhood Ali, QA, AI evaluation, build" width="1200" height="3374">
 
 https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580
 
@@ -41,16 +41,16 @@ https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580
 
 **QA and AI evaluation:** manual web and mobile testing, exploratory and functional testing, regression testing, UI/UX auditing, bug reporting, AI output evaluation, data annotation, technical writing.
 
-**Code:** C, C++, Python, JavaScript, TypeScript, HTML, CSS, SQL, GSAP, Git, GitHub, Node.js, Express, Rust, OpenGL, SFML, CMake, Playwright, Linux, shell scripting.
+**Code:** C, C++, Python, JavaScript, TypeScript, Java, HTML, CSS, SQL, Bash, GSAP, Git, GitHub, Node.js, Express, Remix, Rust, OpenGL, GLSL, SFML, CMake, Playwright, Pytest, Linux, Windows, Embedded systems.
 
-**Building toward:** React, Electron, Tauri, FastAPI, Tailwind CSS, Vite, Supabase, Vercel, Docker, GitHub Actions, Ollama, AI cyber defence (agent honeypots, prompt-injection guards, threat detection). Used in builds above, not claimed as mastered.
+**Building toward:** React, Electron, Tauri, FastAPI, Tailwind CSS, Vite, Supabase, Vercel, Docker, GitHub Actions, Ollama, MLX, MCP, LLM agents, Android, Odoo, MS Access, AI cyber defence (agent honeypots, prompt-injection guards, threat detection). Used in builds above, not claimed as mastered.
 
 **Direction:** real-world industrial AI. Self-improving AI apps with their own data, service as software (sell the result, not the tool), physical AI for factories and machines, and cybersecurity for AI agents.
 
 **Most used in my repos right now**
 
 <!-- AUTO:TECH:START -->
-`C` · `C++` · `Python` · `JavaScript` · `HTML5` · `CSS3` · `GSAP` · `SQLite` · `Git` · `GitHub` · `TypeScript` · `React` · `FastAPI` · `Tailwind CSS` · `Electron` · `Node.js` · `Express` · `Vite` · `Rust` · `Tauri` · `OpenGL` · `SFML` · `CMake` · `Playwright` · `Supabase` · `Vercel` · `GitHub Actions` · `Docker` · `Linux` · `Ollama`
+`C` · `C++` · `Python` · `JavaScript` · `HTML5` · `CSS3` · `GSAP` · `SQLite` · `Git` · `GitHub` · `TypeScript` · `React` · `FastAPI` · `Tailwind CSS` · `Electron` · `Node.js` · `Express` · `Vite` · `Rust` · `Tauri` · `OpenGL` · `SFML` · `CMake` · `Playwright` · `Supabase` · `Vercel` · `GitHub Actions` · `Docker` · `Linux` · `Ollama` · `SQL` · `Bash` · `Java` · `Android` · `MLX` · `MCP` · `Remix` · `Pytest` · `Cyber Defence` · `LLM Agents` · `Embedded` · `GLSL` · `Odoo` · `MS Access` · `Windows`
 <!-- AUTO:TECH:END -->
 
 <img src="assets/headers/header-activity.svg?v=22dec6" alt="GitHub activity" width="900" height="132" loading="lazy" decoding="async">
@@ -75,7 +75,7 @@ https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580
 **ENG. Mashhood Ali — I build AI systems for a living.**
 
 - **Core focus:** AI evaluation and QA, industrial AI, and cyber defence, practised daily across 12 engineering tracks.
-- **Languages:** Python, TypeScript, JavaScript, C++, Rust, Go, SQL, and Bash.
+- **Languages:** Python, TypeScript, JavaScript, C, C++, Rust, Java, SQL, Bash, HTML, and CSS.
 - **AI / ML:** LLM evaluation, RAG, agents and tool use, prompt engineering, fine-tuning and inference, embeddings and vector search, and applied machine learning.
 - **Engineering:** Production and resilient systems, automation, data pipelines, APIs and backends, testing and QA, DevOps, and secure-by-design delivery.
 - **Practice:** A 12-track daily engineering practice — currently at Day 51–55 — building tested, documented, and reproducible systems in public.

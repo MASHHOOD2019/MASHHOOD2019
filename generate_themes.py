@@ -14,7 +14,8 @@ TOKEN = USER_TOKEN or os.environ.get("GITHUB_TOKEN") or ""
 STACK = ["C","C++","Python","JavaScript","HTML5","CSS3","GSAP","SQLite","Git","GitHub",
          "TypeScript","React","FastAPI","Tailwind CSS","Electron","Node.js","Express","Vite",
          "Rust","Tauri","OpenGL","SFML","CMake","Playwright","Supabase","Vercel",
-         "GitHub Actions","Docker","Linux","Ollama"]  # 30 tiles in theme SVGs; add only, never remove
+         "GitHub Actions","Docker","Linux","Ollama","SQL","Bash","Java","Android","MLX","MCP","Remix",
+         "Pytest","Cyber Defence","LLM Agents","Embedded","GLSL","Odoo","MS Access","Windows"]  # 45 tiles in theme SVGs; add only, never remove
 SEED = {"repos":27,"repos_total":27,"repos_public":24,"repos_private":3,"followers":7,"issues":20,"contributions":398,"current_streak":1,
         "longest_streak":24,"stars":1,"founders":7,"updated":"2026-12-22",
         "recent":[["code-foundry","2026-12-22"],["auditdeck","2026-12-19"],
