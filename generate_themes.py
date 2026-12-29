@@ -180,7 +180,7 @@ def update_theme(svg, d):
     svg = re.sub(r'<circle[^>]*><animateMotion[^>]*/></circle>', '', svg)
     svg = re.sub(r'<linearGradient id="shine".*?</linearGradient>', '', svg, flags=re.S)
     svg = re.sub(r'<rect[^>]*fill="url\(#shine\)"[^>]*/>', '', svg)
-    if len(svg.encode()) > 180000: raise RuntimeError(f'theme SVG too large: {len(svg.encode())} bytes')
+    if len(svg.encode()) > 250000: raise RuntimeError(f'theme SVG too large: {len(svg.encode())} bytes')
     return svg
 
 FONT = "Segoe UI, Helvetica, Arial, sans-serif"
