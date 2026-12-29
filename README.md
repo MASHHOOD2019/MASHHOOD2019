@@ -68,3 +68,14 @@ https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580
 </p>
 
 <img src="assets/images/meme-banner.jpg" alt="Mashhood Ali cartoon banner" width="100%" loading="lazy" decoding="async">
+
+
+## Skill stack — at a glance
+
+**ENG. Mashhood Ali — I build AI systems for a living.**
+
+- **Core focus:** AI evaluation and QA, industrial AI, and cyber defence, practised daily across 12 engineering tracks.
+- **Languages:** Python, TypeScript, JavaScript, C++, Rust, Go, SQL, and Bash.
+- **AI / ML:** LLM evaluation, RAG, agents and tool use, prompt engineering, fine-tuning and inference, embeddings and vector search, and applied machine learning.
+- **Engineering:** Production and resilient systems, automation, data pipelines, APIs and backends, testing and QA, DevOps, and secure-by-design delivery.
+- **Practice:** A 12-track daily engineering practice — currently at Day 51–55 — building tested, documented, and reproducible systems in public.
