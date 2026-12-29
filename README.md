@@ -2,7 +2,7 @@
 
 <a href="https://mashhood2019.github.io/MASHHOOD2019/profile-video-best.mp4"><img src="assets/profile-video.gif?v=22dec6" alt="Play the video with sound" width="100%"></a>
 
-<img src="assets/profile-black-30.svg?v=29dec45" alt="ENG. Mashhood Ali, QA, AI evaluation, build" width="1200" height="3374">
+<img src="assets/profile-black-30.svg?v=29declogo" alt="ENG. Mashhood Ali, QA, AI evaluation, build" width="1200" height="3374">
 
 https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580
 
