@@ -1,23 +1,23 @@
-<img src="assets/headline-maroon.svg?v=20261229-52-573" alt="DON'T READ MY PROFILE. PLAY IT. SOUND ON, OR YOU MISSED THE POINT." width="100%">
+<img src="assets/headline-maroon.svg?v=20261229-52-587" alt="DON'T READ MY PROFILE. PLAY IT. SOUND ON, OR YOU MISSED THE POINT." width="100%">
 
-<a href="https://mashhood2019.github.io/MASHHOOD2019/profile-video-best.mp4"><img src="assets/profile-video.gif?v=20261229-52-573" alt="Play the video with sound" width="100%"></a>
+<a href="https://mashhood2019.github.io/MASHHOOD2019/profile-video-best.mp4"><img src="assets/profile-video.gif?v=20261229-52-587" alt="Play the video with sound" width="100%"></a>
 
-<p align="center"><img src="assets/slices/top.svg?v=20261229-52-573" alt="ENG. Mashhood Ali, QA, AI evaluation, build" width="100%"><img src="assets/slices/projects-header.svg?v=20261229-52-573" alt="Projects worth opening" width="100%"><a href="https://github.com/MASHHOOD2019/galaxy-collision-simulator"><img src="assets/slices/project-galaxy.svg?v=20261229-52-573" alt="galaxy-collision-simulator" width="35%"></a><a href="https://github.com/MASHHOOD2019?tab=repositories&q=Days.51.To.55"><img src="assets/slices/project-12track.svg?v=20261229-52-573" alt="12-track engineering" width="29.3%"></a><a href="https://github.com/MASHHOOD2019/launchproof"><img src="assets/slices/project-launchproof.svg?v=20261229-52-573" alt="launchproof" width="35.7%"></a><img src="assets/slices/find-header.svg?v=20261229-52-573" alt="Find me elsewhere" width="100%"><a href="https://www.linkedin.com/in/mashhood-ali-514862296"><img src="assets/slices/find-linkedin.svg?v=20261229-52-573" alt="LinkedIn" width="35%"></a><a href="mailto:mashhoodalisahito95@gmail.com"><img src="assets/slices/find-email.svg?v=20261229-52-573" alt="Email" width="29.3%"></a><a href="https://github.com/MASHHOOD2019/qa-reports"><img src="assets/slices/find-qa.svg?v=20261229-52-573" alt="QA reports" width="35.7%"></a><img src="assets/slices/footer.svg?v=20261229-52-573" alt="Breaking things that matter" width="100%"></p>
+<p align="center"><img src="assets/slices/top.svg?v=20261229-52-587" alt="ENG. Mashhood Ali, QA, AI evaluation, build" width="100%"><img src="assets/slices/projects-header.svg?v=20261229-52-587" alt="Projects worth opening" width="100%"><a href="https://github.com/MASHHOOD2019/galaxy-collision-simulator"><img src="assets/slices/project-galaxy.svg?v=20261229-52-587" alt="galaxy-collision-simulator" width="35%"></a><a href="https://github.com/MASHHOOD2019?tab=repositories&q=Days.51.To.55"><img src="assets/slices/project-12track.svg?v=20261229-52-587" alt="12-track engineering" width="29.3%"></a><a href="https://github.com/MASHHOOD2019/launchproof"><img src="assets/slices/project-launchproof.svg?v=20261229-52-587" alt="launchproof" width="35.7%"></a><img src="assets/slices/find-header.svg?v=20261229-52-587" alt="Find me elsewhere" width="100%"><a href="https://www.linkedin.com/in/mashhood-ali-514862296"><img src="assets/slices/find-linkedin.svg?v=20261229-52-587" alt="LinkedIn" width="35%"></a><a href="mailto:mashhoodalisahito95@gmail.com"><img src="assets/slices/find-email.svg?v=20261229-52-587" alt="Email" width="29.3%"></a><a href="https://github.com/MASHHOOD2019/qa-reports"><img src="assets/slices/find-qa.svg?v=20261229-52-587" alt="QA reports" width="35.7%"></a><img src="assets/slices/footer.svg?v=20261229-52-587" alt="Breaking things that matter" width="100%"></p>
 
 https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580
 
 <!-- Theme swap: replace profile-black-30.svg above with profile-pink-yellow-30.svg for the maroon/yellow theme. -->
 
 <p align="center">
-  <a href="https://mashhood2019.github.io/MASHHOOD2019/"><img src="assets/pills/pill-interactive-profile.svg?v=20261229-52-573" width="226" height="48" loading="lazy" decoding="async" alt="Interactive profile"></a>
-  <a href="https://www.linkedin.com/in/mashhood-ali-514862296"><img src="assets/pills/pill-linkedin.svg?v=20261229-52-573" width="121" height="48" loading="lazy" decoding="async" alt="LinkedIn"></a>
-  <a href="mailto:mashhoodalisahito95@gmail.com"><img src="assets/pills/pill-email.svg?v=20261229-52-573" width="93" height="48" loading="lazy" decoding="async" alt="Email"></a>
-  <a href="https://github.com/MASHHOOD2019/qa-reports"><img src="assets/pills/pill-qa-reports.svg?v=20261229-52-573" width="140" height="48" loading="lazy" decoding="async" alt="QA reports"></a>
+  <a href="https://mashhood2019.github.io/MASHHOOD2019/"><img src="assets/pills/pill-interactive-profile.svg?v=20261229-52-587" width="226" height="48" loading="lazy" decoding="async" alt="Interactive profile"></a>
+  <a href="https://www.linkedin.com/in/mashhood-ali-514862296"><img src="assets/pills/pill-linkedin.svg?v=20261229-52-587" width="121" height="48" loading="lazy" decoding="async" alt="LinkedIn"></a>
+  <a href="mailto:mashhoodalisahito95@gmail.com"><img src="assets/pills/pill-email.svg?v=20261229-52-587" width="93" height="48" loading="lazy" decoding="async" alt="Email"></a>
+  <a href="https://github.com/MASHHOOD2019/qa-reports"><img src="assets/pills/pill-qa-reports.svg?v=20261229-52-587" width="140" height="48" loading="lazy" decoding="async" alt="QA reports"></a>
 </p>
 
 **ENG. Mashhood Ali**, independent AI evaluation and QA specialist, Karachi, Pakistan. Open to remote work. I build AI systems for a living: I test AI outputs and web products, document what breaks with evidence, and build systems that hold up in the real world, from factory floors to agent harnesses.
 
-<img src="assets/headers/header-proof.svg?v=20261229-52-573" alt="Proof of work" width="900" height="132" loading="lazy" decoding="async">
+<img src="assets/headers/header-proof.svg?v=20261229-52-587" alt="Proof of work" width="900" height="132" loading="lazy" decoding="async">
 
 - **[qa-reports](https://github.com/MASHHOOD2019/qa-reports)**: sample audits and bug reports with reproduction steps.
 - **[Applied-Systems-DEV](https://github.com/MASHHOOD2019/Applied-Systems-DEV)**: telemetry logger and dashboard, secure local vault, QA bug tracker.
@@ -49,7 +49,7 @@ Main contributor and maintainer of my own public work above: 12 daily engineerin
 - **[auditdeck](https://github.com/MASHHOOD2019/auditdeck)**: updated 2026-12-29
 <!-- AUTO:RECENT:END -->
 
-<img src="assets/headers/header-stack.svg?v=20261229-52-573" alt="Tech stack" width="900" height="132" loading="lazy" decoding="async">
+<img src="assets/headers/header-stack.svg?v=20261229-52-587" alt="Tech stack" width="900" height="132" loading="lazy" decoding="async">
 
 **QA and AI evaluation:** manual web and mobile testing, exploratory and functional testing, regression testing, UI/UX auditing, bug reporting, AI output evaluation, data annotation, technical writing.
 
@@ -65,18 +65,18 @@ Main contributor and maintainer of my own public work above: 12 daily engineerin
 `C` · `C++` · `Python` · `JavaScript` · `HTML5` · `CSS3` · `GSAP` · `SQLite` · `Git` · `GitHub` · `TypeScript` · `React` · `FastAPI` · `Tailwind CSS` · `Electron` · `Node.js` · `Express` · `Vite` · `Rust` · `Tauri` · `OpenGL` · `SFML` · `CMake` · `Playwright` · `Supabase` · `Vercel` · `GitHub Actions` · `Docker` · `Linux` · `Ollama` · `SQL` · `Bash` · `Java` · `Android` · `MLX` · `MCP` · `Remix` · `Pytest` · `Cyber Defence` · `LLM Agents` · `Embedded` · `GLSL` · `Odoo` · `MS Access` · `Windows`
 <!-- AUTO:TECH:END -->
 
-<img src="assets/headers/header-activity.svg?v=20261229-52-573" alt="GitHub activity" width="900" height="132" loading="lazy" decoding="async">
+<img src="assets/headers/header-activity.svg?v=20261229-52-587" alt="GitHub activity" width="900" height="132" loading="lazy" decoding="async">
 
-<img src="assets/profile-stats.svg?v=20261229-52-573" alt="GitHub stats, auto-updated every 6 hours" width="900" height="560" loading="lazy" decoding="async">
+<img src="assets/profile-stats.svg?v=20261229-52-587" alt="GitHub stats, auto-updated every 6 hours" width="900" height="560" loading="lazy" decoding="async">
 
 **Experience:** AI Trainer / Quality Evaluator at Mindrift (remote). Software Intern at CodeAlpha. Front-end UI testing and freelance HR operations with Odoo, MS Office and Outlook.
 
-<img src="assets/headers/header-connect.svg?v=20261229-52-573" alt="Connect" width="900" height="132" loading="lazy" decoding="async">
+<img src="assets/headers/header-connect.svg?v=20261229-52-587" alt="Connect" width="900" height="132" loading="lazy" decoding="async">
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mashhood-ali-514862296"><img src="assets/pills/pill-linkedin.svg?v=20261229-52-573" width="121" height="48" loading="lazy" decoding="async" alt="LinkedIn"></a>
-  <a href="mailto:mashhoodalisahito95@gmail.com"><img src="assets/pills/pill-email.svg?v=20261229-52-573" width="93" height="48" loading="lazy" decoding="async" alt="Email"></a>
-  <a href="https://github.com/MASHHOOD2019/qa-reports"><img src="assets/pills/pill-qa-reports.svg?v=20261229-52-573" width="140" height="48" loading="lazy" decoding="async" alt="QA reports"></a>
+  <a href="https://www.linkedin.com/in/mashhood-ali-514862296"><img src="assets/pills/pill-linkedin.svg?v=20261229-52-587" width="121" height="48" loading="lazy" decoding="async" alt="LinkedIn"></a>
+  <a href="mailto:mashhoodalisahito95@gmail.com"><img src="assets/pills/pill-email.svg?v=20261229-52-587" width="93" height="48" loading="lazy" decoding="async" alt="Email"></a>
+  <a href="https://github.com/MASHHOOD2019/qa-reports"><img src="assets/pills/pill-qa-reports.svg?v=20261229-52-587" width="140" height="48" loading="lazy" decoding="async" alt="QA reports"></a>
 </p>
 
 
