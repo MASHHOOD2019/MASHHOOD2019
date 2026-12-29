@@ -43,10 +43,10 @@ Main contributor and maintainer of my own public work above: 12 daily engineerin
 **Recently updated**
 
 <!-- AUTO:RECENT:START -->
-- **[TypeScript.Product.Engineering.Days.51.To.55](https://github.com/MASHHOOD2019/TypeScript.Product.Engineering.Days.51.To.55)**: updated 2026-12-29
-- **[Ai.Automation.Engineering.Days.51.To.55](https://github.com/MASHHOOD2019/Ai.Automation.Engineering.Days.51.To.55)**: updated 2026-12-29
 - **[Sql.Database.Engineering.Days.51.To.55](https://github.com/MASHHOOD2019/Sql.Database.Engineering.Days.51.To.55)**: updated 2026-12-29
 - **[JavaScript.Resilient.Systems.Days.51.To.55](https://github.com/MASHHOOD2019/JavaScript.Resilient.Systems.Days.51.To.55)**: updated 2026-12-29
+- **[auditdeck](https://github.com/MASHHOOD2019/auditdeck)**: updated 2026-12-29
+- **[TypeScript.Product.Engineering.Days.51.To.55](https://github.com/MASHHOOD2019/TypeScript.Product.Engineering.Days.51.To.55)**: updated 2026-12-29
 <!-- AUTO:RECENT:END -->
 
 <img src="assets/headers/header-stack.svg?v=22dec6" alt="Tech stack" width="900" height="132" loading="lazy" decoding="async">
@@ -82,12 +82,12 @@ Main contributor and maintainer of my own public work above: 12 daily engineerin
 <img src="assets/images/meme-banner.jpg" alt="Mashhood Ali cartoon banner" width="100%" loading="lazy" decoding="async">
 
 
-## Skill stack — at a glance
+## Skill stack, at a glance
 
-**ENG. Mashhood Ali — I build AI systems for a living.**
+**ENG. Mashhood Ali, I build AI systems for a living.**
 
 - **Core focus:** AI evaluation and QA, industrial AI, and cyber defence, practised daily across 12 engineering tracks.
 - **Languages:** Python, TypeScript, JavaScript, C, C++, Rust, Java, SQL, Bash, HTML, and CSS.
 - **AI / ML:** LLM evaluation, RAG, agents and tool use, prompt engineering, fine-tuning and inference, embeddings and vector search, and applied machine learning.
 - **Engineering:** Production and resilient systems, automation, data pipelines, APIs and backends, testing and QA, DevOps, and secure-by-design delivery.
-- **Practice:** A 12-track daily engineering practice — currently at Day 51–55 — building tested, documented, and reproducible systems in public.
+- **Practice:** A 12-track daily engineering practice, currently at Day 51-55, building tested, documented, and reproducible systems in public.
