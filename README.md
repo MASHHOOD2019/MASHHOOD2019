@@ -26,7 +26,19 @@ https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580
 - **[galaxy-collision-simulator](https://github.com/MASHHOOD2019/galaxy-collision-simulator)**: Milky Way vs Andromeda, C++ and OpenGL compute. In progress, honest numbers in the repo.
 - **[code-foundry](https://github.com/MASHHOOD2019/code-foundry)**: where the daily build practice started.
 - **Daily engineering practice, 12 tracks**: every day I ship tested, researched programs across C++, Python, JavaScript, SQL, AI automation, TypeScript, FastAPI/React, C/embedded, Linux/shell, QA testing, Rust and AI cyber defence. Five-day repo blocks, report-style README, screenshot and passing tests in every repo. Day 51 and counting.
-- **Open source**: merged contributor to [cleanyourtv](https://github.com/Gathin23/cleanyourtv/pull/5344). Open pull requests in AI model inference, agent assistants, agent harnesses and security tooling, two fresh contributions a day.
+**Open source contributions**
+
+Merged contributor, and active contributor with pull requests under review in leading AI projects. Two fresh contributions a day, solid problems only, each with tests and a clean, evidence-based description.
+
+| Project | Genre | Contribution | Status |
+| --- | --- | --- | --- |
+| [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) (67k stars) | Android launcher | Fixed `show_stats` reporting 0 MB when the kernel reports `MemAvailable` greater than `MemTotal`, with tests pinning both paths ([PR #5344](https://github.com/Gathin23/cleanyourtv/pull/5344)) | **Merged contributor** |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | AI agent assistant | `terminal(notify=true)` now infers `background=true` instead of refusing and looping the model ([PR #178369](https://github.com/NousResearch/hermes-agent/pull/178369)) | Open, under review |
+| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | Agent harness | Sends a stable `CommandCode-Session-Id` header so the command-code provider stops failing every turn ([PR #8022](https://github.com/codewhale-hq/Codewhale/pull/8022)) | Open, under review |
+| [exo-explore/exo](https://github.com/exo-explore/exo) | Model inference | Clears the MLX Metal buffer cache between pipeline-parallel prefill chunks, stopping memory growth and swap at long context ([PR #2660](https://github.com/exo-explore/exo/pull/2660)) | Open, under review |
+| [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | AI security | Rootless Docker support: mounts the host Docker socket that actually exists ([PR #169](https://github.com/openhackai/OpenHack/pull/169)) | Open, security review passed 5/5 |
+
+Main contributor and maintainer of my own public work above: 12 daily engineering tracks, QA and AI evaluation tooling, and the Galaxy Collision Simulator.
 
 **Recently updated**
 
