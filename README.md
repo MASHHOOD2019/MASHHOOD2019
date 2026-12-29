@@ -29,10 +29,10 @@ https://github.com/user-attachments/assets/9f348fa6-c9b8-4f24-84e8-590afaf57580
 **Recently updated**
 
 <!-- AUTO:RECENT:START -->
-- **[Cyber.Security.Ai.Defence.Days.49.To.53](https://github.com/MASHHOOD2019/Cyber.Security.Ai.Defence.Days.49.To.53)**: updated 2026-12-28
-- **[Rust.Systems.Engineering.Days.46.To.50](https://github.com/MASHHOOD2019/Rust.Systems.Engineering.Days.46.To.50)**: updated 2026-12-28
-- **[Qa.Testing.Engineering.Days.46.To.50](https://github.com/MASHHOOD2019/Qa.Testing.Engineering.Days.46.To.50)**: updated 2026-12-28
-- **[Linux.Systems.Automation.Days.46.To.50](https://github.com/MASHHOOD2019/Linux.Systems.Automation.Days.46.To.50)**: updated 2026-12-28
+- **[TypeScript.Product.Engineering.Days.51.To.55](https://github.com/MASHHOOD2019/TypeScript.Product.Engineering.Days.51.To.55)**: updated 2026-12-29
+- **[Ai.Automation.Engineering.Days.51.To.55](https://github.com/MASHHOOD2019/Ai.Automation.Engineering.Days.51.To.55)**: updated 2026-12-29
+- **[Sql.Database.Engineering.Days.51.To.55](https://github.com/MASHHOOD2019/Sql.Database.Engineering.Days.51.To.55)**: updated 2026-12-29
+- **[JavaScript.Resilient.Systems.Days.51.To.55](https://github.com/MASHHOOD2019/JavaScript.Resilient.Systems.Days.51.To.55)**: updated 2026-12-29
 <!-- AUTO:RECENT:END -->
 
 <img src="assets/headers/header-stack.svg?v=22dec6" alt="Tech stack" width="900" height="132" loading="lazy" decoding="async">

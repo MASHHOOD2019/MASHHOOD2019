@@ -1,7 +1,7 @@
 {
-  "repos": 45,
-  "repos_total": 45,
-  "repos_public": 42,
+  "repos": 51,
+  "repos_total": 51,
+  "repos_public": 48,
   "repos_private": 3,
   "followers": 7,
   "issues": 20,
@@ -10,33 +10,33 @@
   "longest_streak": 24,
   "stars": 1,
   "founders": 7,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "recent": [
     [
-      "Cyber.Security.Ai.Defence.Days.49.To.53",
-      "2026-12-28"
+      "TypeScript.Product.Engineering.Days.51.To.55",
+      "2026-12-29"
     ],
     [
-      "Rust.Systems.Engineering.Days.46.To.50",
-      "2026-12-28"
+      "Ai.Automation.Engineering.Days.51.To.55",
+      "2026-12-29"
     ],
     [
-      "Qa.Testing.Engineering.Days.46.To.50",
-      "2026-12-28"
+      "Sql.Database.Engineering.Days.51.To.55",
+      "2026-12-29"
     ],
     [
-      "Linux.Systems.Automation.Days.46.To.50",
-      "2026-12-28"
+      "JavaScript.Resilient.Systems.Days.51.To.55",
+      "2026-12-29"
     ]
   ],
   "languages": [
     [
       "Python",
-      14
+      17
     ],
     [
       "C++",
-      5
+      6
     ],
     [
       "HTML",
@@ -44,11 +44,11 @@
     ],
     [
       "JavaScript",
-      3
+      4
     ],
     [
       "TypeScript",
-      3
+      4
     ]
   ]
 }
