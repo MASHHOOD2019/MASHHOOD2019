@@ -173,7 +173,7 @@ def update_theme(svg, d):
     bar = round(840 * min(d["current_streak"],30)/30)
     svg = re.sub(r'(<animate attributeName="width" from="0" to=")\d+(" dur="1.6s")',
                  rf'\g<1>{bar}\g<2>', svg)
-    for old,new in [(">code-foundry</text>",">12-track daily engineering</text>"),("One real program a day, the daily streak, kept honest.","Day 51 done. Report, tests and screenshot in every repo."),("Milky Way vs Andromeda, simulated in OpenGL compute.","cleanyourtv merged. Four AI genre PRs under review."),(">OOP PROJECT</text>",">MERGED PR</text>"),("Pre-launch QA checks so founders ship without the 2am bug.","OpenGL galaxy simulation and pre-launch QA checks.")]: svg = svg.replace(old,new,1)
+    for old,new in [(">code-foundry</text>",">12-track daily engineering</text>"),("One real program a day, the daily streak, kept honest.","Day 51 done. Report, tests and screenshot in every repo."),("Milky Way vs Andromeda, simulated in OpenGL compute.","2 merged PRs. Five AI genre PRs under review."),("cleanyourtv merged. Four AI genre PRs under review.","2 merged PRs. Five AI genre PRs under review."),(">OOP PROJECT</text>",">MERGED PR</text>"),("Pre-launch QA checks so founders ship without the 2am bug.","OpenGL galaxy simulation and pre-launch QA checks.")]: svg = svg.replace(old,new,1)
     # 12-track practice day: Day 51 on 2026-12-29, one per day after that.
     day_num = 51 + (date.today() - date(2026, 12, 29)).days
     if day_num >= 51:
@@ -287,7 +287,7 @@ def main():
             t = re.sub(r'currently at Day \d+-\d+', f'currently at Day {block}-{block+4}', t)
         # Cache bust every asset image whenever the data changes, otherwise
         # the GitHub app keeps serving the old SVG from its image cache.
-        cache_key = f'{d["updated"].replace("-", "")}-{d["repos_total"]}-{d["contributions"]}'
+        cache_key = f'{d["updated"].replace("-", "")}-{d["repos_total"]}-{d["contributions"]}-pr2'
         t = re.sub(r'(assets/[^"\s]+?)\?v=[A-Za-z0-9-]+', rf'\g<1>?v={cache_key}', t)
         # Cartoon banner is always the actual last line of the README.
         banner = re.search(r'<img src="assets/images/meme-banner\.jpg"[^>]*>', t)
