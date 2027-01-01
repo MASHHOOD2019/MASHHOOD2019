@@ -1,17 +1,21 @@
 {
-  "repos": 60,
-  "repos_total": 60,
-  "repos_public": 57,
+  "repos": 61,
+  "repos_total": 61,
+  "repos_public": 58,
   "repos_private": 3,
-  "followers": 7,
+  "followers": 6,
   "issues": 20,
-  "contributions": 625,
+  "contributions": 630,
   "current_streak": 11,
   "longest_streak": 24,
   "stars": 1,
   "founders": 7,
   "updated": "2027-01-01",
   "recent": [
+    [
+      "portfolio",
+      "2027-01-01"
+    ],
     [
       "Cyber.Security.Ai.Defence.Days.54.To.58",
       "2027-01-01"
@@ -22,10 +26,6 @@
     ],
     [
       "Qa.Testing.Engineering.Days.51.To.55",
-      "2027-01-01"
-    ],
-    [
-      "Linux.Systems.Automation.Days.51.To.55",
       "2027-01-01"
     ]
   ],
@@ -40,7 +40,7 @@
     ],
     [
       "HTML",
-      4
+      5
     ],
     [
       "JavaScript",
